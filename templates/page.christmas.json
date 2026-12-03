@@ -1,0 +1,1536 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow_R8g6Mr": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_aGzWGV": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Black_Friday_banner2-pc.webp",
+            "mobile_image": "shopify://shop_images/Black_Friday_banner2-M.webp",
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_font_size": 40,
+            "mobile_heading_font_size": 32,
+            "heading_2": "",
+            "heading2_font_size": 22,
+            "mobile_heading2_font_size": 20,
+            "subheading": "",
+            "button_label": "",
+            "link": "shopify://products/luna",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": "",
+            "mobile_box_align": "middle",
+            "mobile_color_scheme": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_aGzWGV"
+      ],
+      "name": "t:sections.slideshow.presets.name",
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "adapt_image",
+        "slider_visual": "counter",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "show_text_below": true,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "accessibility_info": ""
+      }
+    },
+    "black_friday_navigation_FE93PA": {
+      "type": "black-friday-navigation",
+      "blocks": {
+        "item_YqYQhR": {
+          "type": "item",
+          "settings": {
+            "text": "Gift Sets",
+            "target_anchor": "gift-sets",
+            "mobile_line_height": 100
+          }
+        },
+        "item_gfhJYX": {
+          "type": "item",
+          "settings": {
+            "text": "Best Sellers",
+            "target_anchor": "best-sellers",
+            "mobile_line_height": 120
+          }
+        },
+        "item_xQkfLM": {
+          "type": "item",
+          "settings": {
+            "text": "Butterfly Bracelet Set",
+            "target_anchor": "butterfly-bracelet-set",
+            "mobile_line_height": 100
+          }
+        },
+        "item_VGUzbb": {
+          "type": "item",
+          "settings": {
+            "text": "FAQ",
+            "target_anchor": "faq",
+            "mobile_line_height": 100
+          }
+        }
+      },
+      "block_order": [
+        "item_YqYQhR",
+        "item_gfhJYX",
+        "item_xQkfLM",
+        "item_VGUzbb"
+      ],
+      "name": "黑五专属导航栏",
+      "settings": {
+        "navigation_label": "Black Friday navigation",
+        "background_color": "#600012",
+        "text_color": "#ffffff",
+        "hover_background_color": "#fcc12b",
+        "hover_text_color": "#600012",
+        "active_background_color": "#600012",
+        "active_text_color": "#fcc12b",
+        "divider_color": "rgba(255, 255, 255, 0.2)",
+        "desktop_font_size": 20,
+        "desktop_height": 80,
+        "mobile_font_size": 14,
+        "mobile_height": 60,
+        "desktop_padding_top": 0,
+        "desktop_padding_bottom": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0
+      }
+    },
+    "slideshow_HHnnWV": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_Mxrq3g": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Black_Friday20-pc.webp",
+            "mobile_image": "shopify://shop_images/Black_Friday20-M.webp",
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_font_size": 40,
+            "mobile_heading_font_size": 32,
+            "heading_2": "",
+            "heading2_font_size": 22,
+            "mobile_heading2_font_size": 20,
+            "subheading": "",
+            "button_label": "",
+            "link": "shopify://products/luna",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": "",
+            "mobile_box_align": "middle",
+            "mobile_color_scheme": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_Mxrq3g"
+      ],
+      "name": "t:sections.slideshow.presets.name",
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "adapt_image",
+        "slider_visual": "counter",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "show_text_below": true,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 0,
+        "accessibility_info": ""
+      }
+    },
+    "black_friday_gift_sets_DN9bQT": {
+      "type": "black-friday-gift-sets",
+      "blocks": {
+        "product_card_w9qPK9": {
+          "type": "product_card",
+          "settings": {
+            "image_position": "right",
+            "variant_id": "",
+            "product": "fany-luna-ultimate-glam-gift-set",
+            "title": "FANY Luna Ultimate Glam Gift Set",
+            "price_text": "$169.99",
+            "compare_price_text": "$289.99",
+            "contents": "<p>What’s Included:</p><ul><li>1 × Mother-of-Pearl Butterfly Bracelet</li><li>1 × Meow Crystal Bracelet Watch Band</li><li>1 × Stellar Crystal Bangle Watch Band</li><li>1 × Geometric Mother-of-Pearl Leather Watch Band</li><li>1 × FANY Luna Small Smartwatch for Women–Mocha Brown</li></ul>",
+            "desktop_image": "shopify://shop_images/Black_Friday21.webp",
+            "mobile_image": "shopify://shop_images/Black_Friday21.webp",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$120"
+          }
+        },
+        "product_card_pyxCHt": {
+          "type": "product_card",
+          "settings": {
+            "image_position": "right",
+            "variant_id": "",
+            "product": "fany-luna-timeless-elegance-gift-set",
+            "title": "FANY Luna Timeless Elegance Gift Set",
+            "price_text": "$149.99",
+            "compare_price_text": "$249.99",
+            "contents": "<p>What’s Included:</p><ul><li>1 × Mother-of-Pearl Butterfly Bracelet</li><li>1 × Stellar Crystal Bangle Watch Band</li><li>1 × Geometric Mother-of-Pearl Leather Watch Band</li><li>1 × FANY Luna Small Smartwatch for Women–Moonlight Gray</li></ul>",
+            "desktop_image": "shopify://shop_images/Black_Friday22.webp",
+            "mobile_image": "shopify://shop_images/Black_Friday22.webp",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$100"
+          }
+        },
+        "product_card_aLUYkV": {
+          "type": "product_card",
+          "settings": {
+            "image_position": "right",
+            "variant_id": "",
+            "product": "fany-luna-chic-sparkle-gift-set",
+            "title": "FANY Luna Chic Sparkle Gift Set",
+            "price_text": "$129.99",
+            "compare_price_text": "$209.99",
+            "contents": "<p>What’s Included:</p><ul><li>1 × Mother-of-Pearl Butterfly Bracelet</li><li>1 × Meow Crystal Bracelet Watch Band</li><li>1 × FANY Luna Small Smartwatch for Women–Rose Gold</li></ul>",
+            "desktop_image": "shopify://shop_images/Black_Friday23.webp",
+            "mobile_image": "shopify://shop_images/Black_Friday23.webp",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$80"
+          }
+        }
+      },
+      "block_order": [
+        "product_card_w9qPK9",
+        "product_card_pyxCHt",
+        "product_card_aLUYkV"
+      ],
+      "name": "黑五礼盒商品模块",
+      "settings": {
+        "navigation_anchor": "gift-sets",
+        "heading": "Black Friday Gift Sets Are Here!",
+        "description": "<p>Save up to <strong>$120</strong> on our gift sets! Pair a stylish leather smartwatch with crystal band and a butterfly bracelet</p><p>—one watch, endless styles. The perfect gift for her!</p>",
+        "add_label": "Add to cart",
+        "buy_label": "Buy Now",
+        "off_label": "OFF",
+        "show_default_image": true,
+        "image_alt": "Flash Deal",
+        "background_color": "#221008",
+        "mobile_background_color": "#221008",
+        "heading_color": "#ffffff",
+        "description_color": "#ffffff",
+        "highlight_color": "#fcc12b",
+        "glow_color": "#ffb800",
+        "glow_inner_color": "#fcc12b",
+        "card_background": "#ffffff",
+        "card_text_color": "#1e0e06",
+        "price_color": "#af3335",
+        "buy_background": "#fcc12b",
+        "buy_text": "#600012",
+        "heading_glow": true,
+        "description_opacity": 80,
+        "desktop_heading_size": 28,
+        "desktop_heading_width": 416,
+        "desktop_description_size": 16,
+        "desktop_description_width": 952,
+        "desktop_image_width": 240,
+        "desktop_image_height": 90,
+        "desktop_card_title_size": 28,
+        "desktop_card_title_line_height": 120,
+        "desktop_contents_size": 16,
+        "desktop_contents_line_height": 150,
+        "desktop_price_size": 50,
+        "desktop_compare_size": 30,
+        "desktop_heading_line_height": 120,
+        "desktop_description_line_height": 150,
+        "mobile_heading_size": 24,
+        "mobile_heading_width": 267,
+        "mobile_description_size": 16,
+        "mobile_description_width": 361,
+        "mobile_image_width": 240,
+        "mobile_image_height": 90,
+        "mobile_card_title_size": 24,
+        "mobile_card_title_line_height": 120,
+        "mobile_contents_size": 16,
+        "mobile_contents_line_height": 150,
+        "mobile_price_size": 32,
+        "mobile_compare_size": 20,
+        "mobile_heading_line_height": 120,
+        "mobile_description_line_height": 150,
+        "desktop_image_heading_gap": 10,
+        "desktop_heading_description_gap": 10,
+        "desktop_header_cards_gap": 40,
+        "desktop_card_gap": 80,
+        "desktop_copy_gap": 20,
+        "mobile_image_heading_gap": 10,
+        "mobile_heading_description_gap": 10,
+        "mobile_header_cards_gap": 20,
+        "mobile_card_gap": 20,
+        "mobile_copy_gap": 20,
+        "desktop_padding_top": 80,
+        "desktop_padding_bottom": 80,
+        "mobile_padding_top": 40,
+        "mobile_padding_bottom": 40
+      }
+    },
+    "black_friday_product_grid_a34dV3": {
+      "type": "black-friday-product-grid",
+      "blocks": {
+        "product_card_Y3hQwL": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/luna?variant=45721714360474",
+            "product": "",
+            "title": "FANY Luna Leather Smartwatch for Women Mocha Brown",
+            "price_text": "$109.99",
+            "compare_price_text": "$129.99",
+            "image_alt": "FANY Luna Leather Smartwatch for Women Mocha Brown",
+            "show_badge": true,
+            "badge_amount": "$20"
+          }
+        },
+        "product_card_fTrHwc": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/luna?variant=45984830652570",
+            "product": "",
+            "title": "FANY Luna Leather Smartwatch for Women Moonlight Gray",
+            "price_text": "$109.99",
+            "compare_price_text": "$129.99",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$20"
+          }
+        },
+        "product_card_CDP6xX": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/luna?variant=47982156611738",
+            "product": "",
+            "title": "FANY Luna Leather Smartwatch for Women Blush Rose",
+            "price_text": "$109.99",
+            "compare_price_text": "$129.99",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$20"
+          }
+        },
+        "product_card_nHaMrM": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/luna?variant=46713153487002",
+            "product": "",
+            "title": "FANY Luna Leather Smartwatch for Women Modern Silver",
+            "price_text": "$109.99",
+            "compare_price_text": "$129.99",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$20"
+          }
+        },
+        "product_card_w6Gi7x": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/luna?variant=46713046106266",
+            "product": "",
+            "title": "FANY Luna Leather Smartwatch for Women Passion Red",
+            "price_text": "$109.99",
+            "compare_price_text": "$129.99",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$20"
+          }
+        },
+        "product_card_ExcnYM": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/luna?variant=47562245865626",
+            "product": "",
+            "title": "FANY Luna Leather Smartwatch for Women Rose Gold",
+            "price_text": "$109.99",
+            "compare_price_text": "$129.99",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$20"
+          }
+        },
+        "product_card_PKdMeK": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/fany-luna-stylish-silicone-smartwatch-for-women?variant=47823963685018",
+            "product": "",
+            "title": "FANY Luna Silicone Smartwatch for Women Orchid Purple",
+            "price_text": "$74.99",
+            "compare_price_text": "$89.99",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$15"
+          }
+        },
+        "product_card_aTDpqX": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/fany-luna-stylish-silicone-smartwatch-for-women?variant=47823963717786",
+            "product": "",
+            "title": "FANY Luna Silicone Smartwatch for Women Morning Pink",
+            "price_text": "$74.99",
+            "compare_price_text": "$89.99",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$15"
+          }
+        },
+        "product_card_rKxpdP": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/fany-luna-stylish-silicone-smartwatch-for-women?variant=47823963750554",
+            "product": "",
+            "title": "FANY Luna Silicone Smartwatch for Women Cloud Cream",
+            "price_text": "$74.99",
+            "compare_price_text": "$89.99",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$15"
+          }
+        },
+        "product_card_pX8U3H": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/fany-luna-stylish-silicone-smartwatch-for-women?variant=47827619971226",
+            "product": "",
+            "title": "FANY Luna Silicone Smartwatch for Women Dream Purple",
+            "price_text": "$74.99",
+            "compare_price_text": "$89.99",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$15"
+          }
+        },
+        "product_card_ti6y4q": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/meow-crystal-bracelet-watch-band",
+            "product": "",
+            "title": "Meow Crystal Bracelet Watch Band",
+            "price_text": "$34.99",
+            "compare_price_text": "$39.99",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$5"
+          }
+        },
+        "product_card_CXEGVK": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/stellar-crystal-bangle-watch-band",
+            "product": "",
+            "title": "Stellar Crystal Bangle Watch Band",
+            "price_text": "$34.99",
+            "compare_price_text": "$39.99",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$5"
+          }
+        },
+        "product_card_NYz6RA": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/geometric-mother-of-pearl-leather-bracelet-watch-band",
+            "product": "",
+            "title": "Geometric Mother of Pearl Leather Bracelet Watch Band",
+            "price_text": "$34.99",
+            "compare_price_text": "$39.99",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$5"
+          }
+        },
+        "product_card_dpKNcA": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/16-mm-quick-release-leather-watch-band?variant=48139086200986",
+            "product": "",
+            "title": "16 mm Quick Release Leather Band  Blush Rose",
+            "price_text": "$34.99",
+            "compare_price_text": "$39.99",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$5"
+          }
+        },
+        "product_card_eqzkxm": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/16-mm-quick-release-leather-watch-band?variant=45689640321178",
+            "product": "",
+            "title": "16 mm Quick Release Leather Band Burgundy Red",
+            "price_text": "$34.99",
+            "compare_price_text": "$39.99",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$5"
+          }
+        },
+        "product_card_iMQzHJ": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/16-mm-quick-release-leather-watch-band?variant=45689640288410",
+            "product": "",
+            "title": "16 mm Quick Release Leather Band  Mocha Brown",
+            "price_text": "$34.99",
+            "compare_price_text": "$39.99",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$5"
+          }
+        }
+      },
+      "block_order": [
+        "product_card_Y3hQwL",
+        "product_card_fTrHwc",
+        "product_card_CDP6xX",
+        "product_card_nHaMrM",
+        "product_card_w6Gi7x",
+        "product_card_ExcnYM",
+        "product_card_PKdMeK",
+        "product_card_aTDpqX",
+        "product_card_rKxpdP",
+        "product_card_pX8U3H",
+        "product_card_ti6y4q",
+        "product_card_CXEGVK",
+        "product_card_NYz6RA",
+        "product_card_dpKNcA",
+        "product_card_eqzkxm",
+        "product_card_iMQzHJ"
+      ],
+      "name": "黑五变体商品网格",
+      "settings": {
+        "navigation_anchor": "best-sellers",
+        "heading": "Early Black Friday Deals",
+        "description": "<p>Spend Less, Gift More. Buy 2 for 20% off, 3 or more for 25% off, and get a FREE Butterfly Bracelet ($39.99 value)</p><p>with every Leather Smartwatch purchase.</p>",
+        "mobile_heading": "Black Friday Gift Sets Are Here!",
+        "mobile_description": "<p>Spend Less, Gift More. Buy 2 for 20% off, 3 or more for 25% off, and get a FREE Butterfly Bracelet ($39.99 value) with every Leather Smartwatch purchase.</p>",
+        "show_sparkles": true,
+        "add_label": "Add to cart",
+        "buy_label": "Buy Now",
+        "off_label": "OFF",
+        "show_default_image": true,
+        "image_alt": "Flash Deal",
+        "background_color": "#221008",
+        "mobile_background_color": "#221008",
+        "heading_color": "#ffffff",
+        "description_color": "#ffffff",
+        "highlight_color": "#fcc12b",
+        "glow_color": "#ffb800",
+        "glow_inner_color": "#fcc12b",
+        "card_background": "#ffffff",
+        "card_text_color": "#1e0e06",
+        "price_color": "#af3335",
+        "buy_background": "#fcc12b",
+        "buy_text": "#600012",
+        "heading_glow": true,
+        "description_opacity": 80,
+        "desktop_heading_size": 28,
+        "desktop_heading_width": 416,
+        "desktop_description_size": 16,
+        "desktop_description_width": 952,
+        "desktop_image_width": 368,
+        "desktop_image_height": 96,
+        "desktop_card_title_size": 18,
+        "desktop_card_title_line_height": 150,
+        "desktop_price_size": 30,
+        "desktop_compare_size": 20,
+        "desktop_heading_line_height": 120,
+        "desktop_description_line_height": 150,
+        "mobile_heading_size": 24,
+        "mobile_heading_width": 267,
+        "mobile_description_size": 16,
+        "mobile_description_width": 361,
+        "mobile_image_width": 240,
+        "mobile_image_height": 90,
+        "mobile_card_title_size": 14,
+        "mobile_card_title_line_height": 150,
+        "mobile_price_size": 20,
+        "mobile_compare_size": 14,
+        "mobile_heading_line_height": 120,
+        "mobile_description_line_height": 150,
+        "desktop_image_heading_gap": 10,
+        "desktop_heading_description_gap": 10,
+        "desktop_header_cards_gap": 40,
+        "desktop_card_gap": 40,
+        "desktop_copy_gap": 10,
+        "mobile_image_heading_gap": 10,
+        "mobile_heading_description_gap": 10,
+        "mobile_header_cards_gap": 20,
+        "mobile_card_gap": 20,
+        "mobile_copy_gap": 10,
+        "desktop_column_gap": 16,
+        "mobile_column_gap": 11,
+        "desktop_padding_top": 80,
+        "desktop_padding_bottom": 80,
+        "mobile_padding_top": 40,
+        "mobile_padding_bottom": 40
+      }
+    },
+    "black_friday_bracelet_sets_bpt3FW": {
+      "type": "black-friday-bracelet-sets",
+      "blocks": {
+        "product_card_VtTHHA": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/fany-luna-leather-smartwatch-butterfly-bracelet?variant=48688363307162",
+            "product": "",
+            "title": "FANY Luna Leather Smartwatch & Butterfly Bracelet Gift Set Moonlight Gray",
+            "price_text": "$99.99",
+            "compare_price_text": "$169.99",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$70"
+          }
+        },
+        "product_card_Qm3JfU": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/fany-luna-leather-smartwatch-butterfly-bracelet?variant=48688363176090",
+            "product": "",
+            "title": "FANY Luna Leather Smartwatch & Butterfly Bracelet Gift Set Mocha Brown",
+            "price_text": "$99.99",
+            "compare_price_text": "$169.99",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$70"
+          }
+        },
+        "product_card_973bAf": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/fany-luna-leather-smartwatch-butterfly-bracelet?variant=48688363274394",
+            "product": "",
+            "title": "FANY Luna Leather Smartwatch & Butterfly Bracelet Gift Set Passion Red",
+            "price_text": "$99.99",
+            "compare_price_text": "$169.99",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$70"
+          }
+        },
+        "product_card_P3pn6K": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/fany-luna-leather-smartwatch-butterfly-bracelet?variant=48688363241626",
+            "product": "",
+            "title": "FANY Luna Leather Smartwatch & Butterfly Bracelet Gift Set Rose Gold",
+            "price_text": "$99.99",
+            "compare_price_text": "$169.99",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$70"
+          }
+        },
+        "product_card_pCYEKf": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/fany-luna-leather-smartwatch-butterfly-bracelet?variant=48688363208858",
+            "product": "",
+            "title": "FANY Luna Leather Smartwatch & Butterfly Bracelet Gift Set Blush Rose",
+            "price_text": "$99.99",
+            "compare_price_text": "$169.99",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$70"
+          }
+        },
+        "product_card_9GhNtJ": {
+          "type": "product_card",
+          "settings": {
+            "variant_id": "https://fany.us/products/fany-luna-leather-smartwatch-butterfly-bracelet?variant=48688363339930",
+            "product": "",
+            "title": "FANY Luna Leather Smartwatch & Butterfly Bracelet Gift Set Modern Silver",
+            "price_text": "$99.99",
+            "compare_price_text": "$169.99",
+            "image_alt": "",
+            "show_badge": true,
+            "badge_amount": "$70"
+          }
+        }
+      },
+      "block_order": [
+        "product_card_VtTHHA",
+        "product_card_Qm3JfU",
+        "product_card_973bAf",
+        "product_card_P3pn6K",
+        "product_card_pCYEKf",
+        "product_card_9GhNtJ"
+      ],
+      "name": "黑五蝴蝶手链礼盒",
+      "settings": {
+        "navigation_anchor": "butterfly-bracelet-set",
+        "heading": "Butterfly Bracelet Gift Set",
+        "description": "<p>Make every moment special with FANY. Get our Butterfly Gift Set for just $99.99 this Black Friday and save $70!</p>",
+        "mobile_heading": "Black Friday Gift Sets Are Here!",
+        "mobile_description": "<p>Make every moment special with FANY. Get our Butterfly Gift Set for just $99.99 this Black Friday and save $70!</p>",
+        "show_sparkles": true,
+        "add_label": "Add to cart",
+        "buy_label": "Buy Now",
+        "off_label": "OFF",
+        "show_default_image": true,
+        "image_alt": "Flash Deal",
+        "background_color": "#221008",
+        "mobile_background_color": "#221008",
+        "heading_color": "#ffffff",
+        "description_color": "#ffffff",
+        "highlight_color": "#fcc12b",
+        "glow_color": "#ffb800",
+        "glow_inner_color": "#fcc12b",
+        "card_background": "#ffffff",
+        "card_text_color": "#1e0e06",
+        "price_color": "#af3335",
+        "buy_background": "#fcc12b",
+        "buy_text": "#600012",
+        "heading_glow": true,
+        "description_opacity": 80,
+        "desktop_heading_size": 28,
+        "desktop_heading_width": 326,
+        "desktop_description_size": 16,
+        "desktop_description_width": 952,
+        "desktop_image_width": 368,
+        "desktop_image_height": 96,
+        "desktop_card_title_size": 18,
+        "desktop_card_title_line_height": 150,
+        "desktop_price_size": 30,
+        "desktop_compare_size": 20,
+        "desktop_heading_line_height": 120,
+        "desktop_description_line_height": 150,
+        "mobile_heading_size": 24,
+        "mobile_heading_width": 267,
+        "mobile_description_size": 16,
+        "mobile_description_width": 361,
+        "mobile_image_width": 240,
+        "mobile_image_height": 90,
+        "mobile_card_title_size": 14,
+        "mobile_card_title_line_height": 150,
+        "mobile_price_size": 20,
+        "mobile_compare_size": 14,
+        "mobile_heading_line_height": 120,
+        "mobile_description_line_height": 150,
+        "desktop_image_heading_gap": 10,
+        "desktop_heading_description_gap": 10,
+        "desktop_header_cards_gap": 40,
+        "desktop_card_gap": 40,
+        "desktop_copy_gap": 10,
+        "mobile_image_heading_gap": 10,
+        "mobile_heading_description_gap": 10,
+        "mobile_header_cards_gap": 20,
+        "mobile_card_gap": 20,
+        "mobile_copy_gap": 10,
+        "desktop_column_gap": 48,
+        "desktop_padding_top": 80,
+        "desktop_padding_bottom": 80,
+        "mobile_padding_top": 40,
+        "mobile_padding_bottom": 40
+      }
+    },
+    "1763087890ff327669": {
+      "type": "apps",
+      "settings": {
+        "include_margins": false
+      }
+    },
+    "luck_draw_HkBAia": {
+      "type": "luck-draw",
+      "disabled": true,
+      "custom_css": [],
+      "name": "抽奖",
+      "settings": {
+        "heading": "Lucky Draws",
+        "heading_size": "h2",
+        "text": "Only at FANY Official Website",
+        "text_style": "f-20",
+        "image": "shopify://shop_images/PC-choujiang.webp",
+        "mobile_image": "shopify://shop_images/M-choujiang.webp",
+        "alignment": "center",
+        "color_scheme": "scheme-2c1859c8-5a8b-46b3-882c-f5414c9f009e",
+        "padding_top": 36,
+        "padding_bottom": 0
+      }
+    },
+    "icon_group_C4fddH": {
+      "type": "icon-group",
+      "blocks": {
+        "image_FR7K8D": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/30-day.png",
+            "text": "30-DayPrice Match"
+          }
+        },
+        "image_dYggGy": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Fast.png",
+            "text": "Fast Local Shipping"
+          }
+        },
+        "image_hYnczK": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/60-day.png",
+            "text": "60-DayFast & Free Returns"
+          }
+        },
+        "image_nTJ789": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2-year.png",
+            "text": "2-Year Warranty"
+          }
+        }
+      },
+      "block_order": [
+        "image_FR7K8D",
+        "image_dYggGy",
+        "image_hYnczK",
+        "image_nTJ789"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".icon-group-list__item {padding: 49px 0px; background: linear-gradient(180deg, #be9773 0%, #584635 100%);}",
+        ".icon-group-list {--grid-mobile-vertical-spacing: 8px; padding: 0px;}",
+        "@media screen and (max-width: 768px) {.icon-group-list__item {padding: 20px 0px; }}"
+      ],
+      "name": "图标组",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "alignment": "center",
+        "columns_desktop": 4,
+        "columns_mobile": 2,
+        "section_color_scheme": "scheme-2c1859c8-5a8b-46b3-882c-f5414c9f009e",
+        "color_scheme": "scheme-2c1859c8-5a8b-46b3-882c-f5414c9f009e",
+        "padding_top": 4,
+        "padding_bottom": 4,
+        "border-radius": 0
+      }
+    },
+    "multicolumn_HqFCFH": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_4BbxRi": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/01-Cycle.webp",
+            "title": "",
+            "subtitle": "",
+            "hr": false,
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_hqQk9b": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/02-Fitness.webp",
+            "title": "",
+            "subtitle": "",
+            "hr": false,
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_mEUPmJ": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/03-Health_Partner.webp",
+            "title": "",
+            "subtitle": "",
+            "hr": false,
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_76CgzT": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/04-OL.webp",
+            "title": "",
+            "subtitle": "",
+            "hr": false,
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_JiAgJP": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/05-Women.webp",
+            "title": "",
+            "subtitle": "",
+            "hr": false,
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_PfGwn7": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/06-Mom.webp",
+            "title": "",
+            "subtitle": "",
+            "hr": false,
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_4BbxRi",
+        "column_hqQk9b",
+        "column_mEUPmJ",
+        "column_76CgzT",
+        "column_JiAgJP",
+        "column_PfGwn7"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".multicolumn__title {justify-content: center;}",
+        ".multicolumn__title .title {color: #f2d0ad;}",
+        ".multicolumn-card__image-wrapper {margin-left: 0rem; margin-right: 0rem;}",
+        ".media {border-radius: 16px;}"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "only_image": true,
+        "title": "Intelligent companion, Effortless Living",
+        "heading_size": "h2",
+        "text": "Your satisfaction is our greatest honor.",
+        "heading_content_gap": 20,
+        "mobile_heading_content_gap": 20,
+        "text_font_size": 20,
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 3,
+        "title_alignment": "center",
+        "column_alignment": "center",
+        "background_style": "none",
+        "hover_background_style": "none",
+        "section_color_scheme": "scheme-2c1859c8-5a8b-46b3-882c-f5414c9f009e",
+        "color_scheme": "scheme-2c1859c8-5a8b-46b3-882c-f5414c9f009e",
+        "column_title_size": 16,
+        "column_subtitle_size": 14,
+        "column_text_size": 14,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "columns_mobile": "2",
+        "mobile_title_alignment": "left",
+        "mobile_column_title_size": 16,
+        "mobile_column_subtitle_size": 14,
+        "mobile_column_text_size": 14,
+        "swipe_on_mobile": false,
+        "mobile_padding_top": 40,
+        "mobile_padding_bottom": 40
+      }
+    },
+    "one_image_word_xrj8Va": {
+      "type": "one-image-word",
+      "disabled": true,
+      "custom_css": [
+        ".img-wrapper-title .wrapper-title {color: #f2d0ad;}",
+        ".img-wrapper-title .wrapper-sub_title {margin-top: 1.5rem;}"
+      ],
+      "name": "t:sections.collage-2.presets.name",
+      "settings": {
+        "heading": "The Lightest and Stylish Smartwatch for Women",
+        "heading_size": "h2",
+        "text": "American Good Design 2025 Gold Award",
+        "text_style": "f-18",
+        "image": "shopify://shop_images/American_Good_Design_2025_Gold_Award.webp",
+        "mobile_image": "shopify://shop_images/M-American_Good_Design_2025_Gold_Award.webp",
+        "button_label": "",
+        "link": "shopify://products/luna",
+        "alignment": "center",
+        "color_scheme": "scheme-2c1859c8-5a8b-46b3-882c-f5414c9f009e",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "one_image_word_c4kw8n": {
+      "type": "one-image-word",
+      "disabled": true,
+      "custom_css": [
+        ".img-wrapper-title .wrapper-title {color: #f2d0ad;}",
+        ".img-wrapper-title .wrapper-sub_title {margin-top: 1.5rem;}"
+      ],
+      "name": "t:sections.collage-2.presets.name",
+      "settings": {
+        "heading": "Turn Your Memories into Watch Faces",
+        "heading_size": "h2",
+        "text": "Happiness on your wrist",
+        "text_style": "f-18",
+        "image": "shopify://shop_images/Watch_Faces.webp",
+        "mobile_image": "shopify://shop_images/M-Watch_Faces.webp",
+        "button_label": "",
+        "link": "",
+        "alignment": "center",
+        "color_scheme": "scheme-2c1859c8-5a8b-46b3-882c-f5414c9f009e",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "one_image_word_jkM9Nc": {
+      "type": "one-image-word",
+      "disabled": true,
+      "custom_css": [
+        ".img-wrapper-title .wrapper-title {color: #f2d0ad;}",
+        ".img-wrapper-title .wrapper-sub_title {margin-top: 1.5rem;}"
+      ],
+      "name": "t:sections.collage-2.presets.name",
+      "settings": {
+        "heading": "7-Day Power. Endless Style.",
+        "heading_size": "h1",
+        "text": "",
+        "text_style": "f-18",
+        "image": "shopify://shop_images/XQ-xuhang-3840x1632-V3.webp",
+        "mobile_image": "shopify://shop_images/M-XQ-xuhang-750x520-V3.webp",
+        "button_label": "",
+        "link": "",
+        "alignment": "center",
+        "color_scheme": "scheme-2c1859c8-5a8b-46b3-882c-f5414c9f009e",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "icon_group_Tpm7wQ": {
+      "type": "icon-group",
+      "blocks": {
+        "image_HF3f6N": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/BD-Heart_rate_monitoring.png",
+            "text": "Heart rate monitoring"
+          }
+        },
+        "image_dpc9tb": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/BD-Step_counting.png",
+            "text": "Step counting"
+          }
+        },
+        "image_PbbAtD": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/BD-110_Workout_Modes.png",
+            "text": "110 Workout Modes"
+          }
+        },
+        "image_YV36b3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/BD-Sync_Phone_Notifications.png",
+            "text": "Sync Phone Notifications"
+          }
+        },
+        "image_d8aLwi": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/BD-2_shortcut_keys.png",
+            "text": "2 shortcut keys"
+          }
+        },
+        "image_tkyYJA": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/BD-Light_Moments.png",
+            "text": "Light Moments"
+          }
+        },
+        "image_QgpjPY": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/BD-1ATM_Waterproof.png",
+            "text": "1ATM Waterproof"
+          }
+        },
+        "image_yUgy39": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/BD-Ble5.3_Connection.png",
+            "text": "Ble5.3 Connection"
+          }
+        },
+        "image_Bhim6R": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/BD-2.5hr_fully_charged.png",
+            "text": "2.5hr fully charged"
+          }
+        },
+        "image_cExCyM": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/BD-others-14.png",
+            "text": "Track blood oxygen"
+          }
+        }
+      },
+      "block_order": [
+        "image_HF3f6N",
+        "image_dpc9tb",
+        "image_PbbAtD",
+        "image_YV36b3",
+        "image_d8aLwi",
+        "image_tkyYJA",
+        "image_QgpjPY",
+        "image_yUgy39",
+        "image_Bhim6R",
+        "image_cExCyM"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".icon-group-list {--grid-desktop-horizontal-spacing: 18px; --grid-desktop-vertical-spacing: 18px; --grid-mobile-horizontal-spacing: 8px; --grid-mobile-vertical-spacing: 8px;}"
+      ],
+      "name": "图标组",
+      "settings": {
+        "title": "Other Highlights",
+        "heading_size": "h2",
+        "alignment": "center",
+        "columns_desktop": 5,
+        "columns_mobile": 2,
+        "section_color_scheme": "scheme-2c1859c8-5a8b-46b3-882c-f5414c9f009e",
+        "color_scheme": "scheme-8bcc2850-38c1-483e-82af-a602c54f71a9",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "border-radius": 0
+      }
+    },
+    "creators_reviews_dX7kz8": {
+      "type": "creators-reviews",
+      "blocks": {
+        "column_AbyrhT": {
+          "type": "column",
+          "name": "pinark_usa",
+          "settings": {
+            "cover_image": "shopify://shop_images/pinark_usa.webp",
+            "color_scheme": "scheme-1",
+            "auth": "@pinark_usa",
+            "url": "https://www.instagram.com/p/DP3l1XFkbGa/",
+            "summary": "<strong>A Chic & Life-Loving Mom</strong>",
+            "description": "Elegance meets technology ✨The FANY Luna Classic Smartwatch combines smart features with timeless style — track your health, stay connected, and look effortlessly chic every day 💕 🩷 Plus, it comes with a 60-day money-back guarantee and a 2-year warranty, so you can shop with confidence!"
+          }
+        },
+        "column_6Bd6cP": {
+          "type": "column",
+          "name": "ginnypaxkrosel",
+          "settings": {
+            "cover_image": "shopify://shop_images/ginnypaxkrosel.webp",
+            "color_scheme": "scheme-1",
+            "auth": "@ginnypaxkrosel",
+            "url": "https://www.instagram.com/p/DPkxVaQjB0k/?img_index=1",
+            "summary": "<strong>A Fashion & lifestyle content creator and mom</strong>",
+            "description": "💖 I finally found a watch that does its smartwatch thing and is fashionable. My new FANY Luna tracks my steps, monitors my sleep, keeps me connected to my phone and even checks my stress levels. The watch has an HD touch display that I just changed to be the cutest picture of my daughter. ✨"
+          }
+        },
+        "column_gRejTe": {
+          "type": "column",
+          "name": "Jennyg2bfit",
+          "settings": {
+            "cover_image": "shopify://shop_images/TS-HR-jennyg2bfit-002.webp",
+            "color_scheme": "scheme-1",
+            "auth": "@Jennyg2bfit",
+            "url": "https://www.instagram.com/reel/DOgrkkGETJ2/",
+            "summary": "<strong>Yoga instructor, wife, mom, cat mom</strong>",
+            "description": "\"This watch has so many wonderful features and options to track your health, fitness and wellness journey. Not only does it have 110 workout modes and heart rate monitoring, it can also track sleep, your moods and stress and syncs up to your playlist too.\""
+          }
+        },
+        "column_hje6gR": {
+          "type": "column",
+          "name": "fashionmeetsritu",
+          "settings": {
+            "cover_image": "shopify://shop_images/fashionmeetsritu.webp",
+            "color_scheme": "scheme-1",
+            "auth": "@fashionmeetsritu",
+            "url": "https://www.instagram.com/p/DPkVEcxkpNE/?img_index=1",
+            "summary": "<strong>A Fashion & Travel Creator</strong>",
+            "description": "Ready to shine with style and smarts? ✨ The FANY Luna Smartwatch is my new go-to for daily life, workouts, and everything in between! 🐾💻 From tracking my steps and heartrate to mood tracking and guiding me through calming breaths, this sleek watch keeps me balanced and looking chic."
+          }
+        },
+        "column_9bGgaL": {
+          "type": "column",
+          "name": "Fitandfashion with krista",
+          "settings": {
+            "cover_image": "shopify://shop_images/TS-HR-fitandfashionwithkrista-002.webp",
+            "color_scheme": "scheme-1",
+            "auth": "@Fitandfashion with krista",
+            "url": "https://www.instagram.com/p/DPEMUfAjjuF/",
+            "summary": "<strong>A fashional mom offers style inspiration for women 30+</strong>",
+            "description": "\"When fashion meets function. 🤎 I have been blown away by this smartwatch…and it’s so pretty! Wearing it every single day! \""
+          }
+        },
+        "column_TEekKJ": {
+          "type": "column",
+          "name": "Anlena_ea",
+          "settings": {
+            "cover_image": "shopify://shop_images/TS-HR-anlena_ea-002.webp",
+            "color_scheme": "scheme-1",
+            "auth": "@Anlena_ea",
+            "url": "https://www.instagram.com/p/DPDGGRHDcdx/",
+            "summary": "<strong>She loves fashion and travel</strong>",
+            "description": "“My little wrist buddy.The FANY Luna Classic Smartwatch keeps me feeling balanced and looking cute all day. From tracking workouts and sleep to moods and heart rate—it’s got me covered. Honestly, every time I check it, I just smile.\""
+          }
+        },
+        "column_tj9fxM": {
+          "type": "column",
+          "name": "Niece_shauniece",
+          "disabled": true,
+          "settings": {
+            "cover_image": "shopify://shop_images/TS-HR-niece_shauniece-002.webp",
+            "color_scheme": "scheme-1",
+            "auth": "Niece_shauniece",
+            "url": "",
+            "summary": "<strong>A busy and fashionable mom</strong>",
+            "description": "\"I’m very pleased with the FANY watch overall. The design is lightweight, comfortable to wear for long periods, and fashionable enough to pair with both casual and professional outfits. Shipping was impressively fast, which made the experience even better.\""
+          }
+        }
+      },
+      "block_order": [
+        "column_AbyrhT",
+        "column_6Bd6cP",
+        "column_gRejTe",
+        "column_hje6gR",
+        "column_9bGgaL",
+        "column_TEekKJ",
+        "column_tj9fxM"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".review-section-title {color: #f2d0ad;}"
+      ],
+      "name": "红人评价",
+      "settings": {
+        "title": "Loved by Fashion, Mom, and Yoga Creators",
+        "heading_size": "h2",
+        "alignment": "center",
+        "section_color_scheme": "scheme-2c1859c8-5a8b-46b3-882c-f5414c9f009e",
+        "color_scheme": "",
+        "padding_top": 48,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_AcjBtT": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_9Wp6DL": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "When does the Black Friday sale start and end?",
+            "icon": "none",
+            "row_content": "<p>Our Early Black Friday Sale runs from November 18 to November 23, followed by our main Black Friday Sale from November 24 to December 2.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_cxPQFx": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How does the Buy More, Save More offer work?",
+            "icon": "none",
+            "row_content": "<p>Enjoy automatic savings when you shop:<br/><br/>Buy 2 items and get 20% OFF.<br/><br/>Buy 3 or more items and get 25% OFF.<br/><br/>No promo code is needed. Simply add eligible items to your cart, and the discount will be applied automatically at checkout.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_rdVrU8": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I combine the Buy More, Save More offer with the free Butterfly Bracelet?",
+            "icon": "none",
+            "row_content": "<p>Yes! You can enjoy both offers when purchasing a leather-strap smartwatch. You'll receive the free Butterfly Bracelet while also enjoying your Buy More, Save More discount.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_7hieFk": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Do Gift Sets qualify for the Buy More, Save More offer?",
+            "icon": "none",
+            "row_content": "<p>No. Gift Sets already come with special discounted prices and are not eligible for the Buy More, Save More offer.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_CEezCT": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Are the Gift Sets discounted?",
+            "icon": "none",
+            "row_content": "<p>Yes! Save up to $120 on selected Gift Sets this Black Friday! Discounted prices are already reflected on the product page.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_NbBki4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What's your return or refund policy?",
+            "icon": "none",
+            "row_content": "<p>We offer a 30-day return and refund policy.<br/>If you’re not fully satisfied with your FANY Luna, you can return it within 30 days of purchase.&nbsp;</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_WbmKRp": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "ls there a warranty on the watch?",
+            "icon": "none",
+            "row_content": "<p>Yes, FANY Luna comes with a two-year warranty that covers manufacturing defects and quality issues.&nbsp;</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_CbXBqt": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is FANY waterproof?",
+            "icon": "none",
+            "row_content": "<p>Yes, FANY Luna is 1ATM waterproof, meaning it’s safe for everyday use and swimming in shallow water. However, please avoid hot water, saunas, or wearing it while showering to protect the sensors and coating.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_et434w": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How long does the battery last on a single charge?",
+            "icon": "none",
+            "row_content": "<p>FANY Luna lasts up to 10 days on a single charge keeping up with your week. Whether you’re working, family traveling, or simply enjoying “me time,” it stays by your side without constant recharging.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_eyGne4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Does it support message notifications (WhatsApp, Instagram, etc.)?",
+            "icon": "none",
+            "row_content": "<p>Yes — FANY Luna supports phone notifications including messaging apps like WhatsApp and Instagram. You can choose which apps to receive alerts from and turn off the ones you don’t need. so your wrist only lights up for what truly matters to you.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_nBLnWt": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How does the FANY Luna smartwatch measure steps?",
+            "icon": "none",
+            "row_content": "<p>FANY Luna uses a professional-grade motion sensor to track your daily movements with accuracy and ease.<br/>It’s not about chasing fitness goals — it’s about knowing you’ve moved enough to care for your health.<br/>From walking the dog, commuting, or taking a mindful stroll after dinner, every step gently reminds you: staying active is also a form of self-care.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_zcaimh": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How does FANY Luna track sleep?",
+            "icon": "none",
+            "row_content": "<p>FANY Luna uses an advanced sleep algorithm combined with a Professional-grade sensor sensor and heart rate monitoring to analyze your sleep stages — light, deep, and REM.<br/>It turns sleep data into insights&nbsp;<br/><br/>FANY Luna understands that sleep can be easily disrupted — by work thoughts that won’t stop, a child’s call at night, or the quiet worries that come before rest.<br/>It helps you see your real sleep rhythm, reminding you that good rest starts with understanding yourself.&nbsp;</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_GBhf9M": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How does FANY Luna measure heart rate?",
+            "icon": "none",
+            "row_content": "<p>FANY Luna uses a Professional-grade sensor optical sensor to detect tiny changes in blood flow beneath your skin — capturing your heartbeats and the subtle expansion and contraction of blood vessels to measure heart rate precisely.<br/><br/>It helps you see how your body responds through real moments of life:<br/>the pressure of back-to-back meetings, the calm after yoga, the rush of family routines, or the quiet pause before sleep, reminding you to care for your body the way you care for everything else.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_WyzMqb": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How does the FANY Luna smartwatch measure blood oxygen？",
+            "icon": "none",
+            "row_content": "<p>FANY Luna uses a professional-grade sensor with red and infrared light technology to measure how much light your blood absorbs, accurately estimating your blood oxygen (SpO₂) level.<br/><br/>It helps you understand your breathing and energy in everyday life — when long meetings leave you drained, late nights bring fatigue, or you just need a deep breath after caring for everyone else.<br/>A quiet reminder that your body also needs its own space to recover and breathe.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_YpiDDn": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "ls FANY Smartwatch compatible with my phone?",
+            "icon": "none",
+            "row_content": "<p>Yes, FANY Luna is compatible with Android™ and iOS devices. Android phones require Android 6.0+ or higher; iOS phones require iOS 9.0+,iPhone 5S).<br/><br/>Android users are advised to download and install via Google Play, and iOS users via the App Store (scan the QR code on the packaging or in the instruction manual to download).&nbsp;</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_7exWnC": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "ls the watch safe for sensitive skin?",
+            "icon": "none",
+            "row_content": "<p>Yes, FANY Luna uses a genuine cowhide leather strap that’s soft, breathable, and gentle on the skin.<br/>It’s carefully crafted to minimize irritation, making it comfortable and safe even for sensitive skin.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_9Wp6DL",
+        "collapsible_row_cxPQFx",
+        "collapsible_row_rdVrU8",
+        "collapsible_row_7hieFk",
+        "collapsible_row_CEezCT",
+        "collapsible_row_NbBki4",
+        "collapsible_row_WbmKRp",
+        "collapsible_row_CbXBqt",
+        "collapsible_row_et434w",
+        "collapsible_row_eyGne4",
+        "collapsible_row_nBLnWt",
+        "collapsible_row_zcaimh",
+        "collapsible_row_GBhf9M",
+        "collapsible_row_WyzMqb",
+        "collapsible_row_YpiDDn",
+        "collapsible_row_7exWnC"
+      ],
+      "custom_css": [
+        ".accordion {border-top: 0.1rem solid #f1eae8; border-bottom: 0.1rem solid #f1eae8;}",
+        ".collapsible-content__heading {color: #f2d0ad;}"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "enable_black_friday_style": true,
+        "faq_navigation_anchor": "faq",
+        "faq_background": "#221008",
+        "faq_heading_color": "#ffffff",
+        "faq_question_color": "#ffffff",
+        "faq_answer_color": "#d4d4d4",
+        "faq_mobile_answer_color": "#ffffff",
+        "faq_heading_glow": true,
+        "faq_glow_color": "#ffb800",
+        "faq_glow_inner_color": "#fcc12b",
+        "faq_heading_size": 28,
+        "faq_mobile_heading_size": 24,
+        "faq_question_line_height": 120,
+        "faq_answer_line_height": 150,
+        "faq_desktop_heading_gap": 24,
+        "faq_mobile_heading_gap": 20,
+        "faq_desktop_item_gap": 40,
+        "faq_mobile_item_gap": 20,
+        "faq_desktop_answer_gap": 12,
+        "faq_mobile_answer_gap": 0,
+        "desktop_padding_top": 80,
+        "desktop_padding_bottom": 80,
+        "mobile_padding_top": 24,
+        "mobile_padding_bottom": 48,
+        "caption": "",
+        "heading": "FAQ",
+        "heading_size": "h2",
+        "heading_color": "#121212",
+        "heading_alignment": "center",
+        "heading_position": "inside",
+        "mobile_heading_size": 28,
+        "layout": "none",
+        "container_color_scheme": "scheme-3",
+        "color_scheme": "scheme-3",
+        "open_first_collapsible_row": true,
+        "hide_question_dividers": false,
+        "questions_padding_top": 0,
+        "questions_padding_bottom": 0,
+        "question_title_font_size": 18,
+        "question_title_font_weight": "700",
+        "answer_font_size": 16,
+        "answer_font_weight": "400",
+        "mobile_question_title_font_size": 16,
+        "mobile_question_title_font_weight": "700",
+        "mobile_answer_font_size": 14,
+        "mobile_answer_font_weight": "400",
+        "image_ratio": "adapt",
+        "desktop_layout": "image_first",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_7NVHGH": {
+      "type": "rich-text",
+      "blocks": {
+        "text_KaqjJG": {
+          "type": "text",
+          "settings": {
+            "text": "<p>FANY. The Intelligent Companion Created for Women<br/>FANY is more than a smartwatch brand; it’s a dedicated companion that truly understands the rhythms of a woman’s life. We are committed to fostering a fashion-forward, healthy, and intelligent lifestyle tailored for women.<br/><br/>FANY’s fusion of elegance and technology has earned global recognition. Our FANY Luna Smartwatch is the proud winner of the American Good Design 2025 Gold Award and the French Design Award 2025.<br/><br/>Our factory, focusing on smart wearables, was founded in 2014. We now employ over 1,300 people , including over 300 R&D engineers , and reinvest 20% of annual revenue into R&D each year. FANY continuously drives technological progress and product refinement. <br/><br/>We champion women — over 80% of our team — as the heart of FANY, embodying vision, elegance, and creative strength that lead the way in innovation and design. <br/><br/>We walk together. Every rhythm, every spark — we share, we feel, we glow.<br/><br/>FANY, See the Vibe.</p>",
+            "font_size": "f-18",
+            "text_width": 1340
+          }
+        }
+      },
+      "block_order": [
+        "text_KaqjJG"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "scheme-606a71e6-b3a2-4ee5-9a99-e22e2fb16830",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52,
+        "block_width": 1340
+      }
+    }
+  },
+  "order": [
+    "slideshow_R8g6Mr",
+    "black_friday_navigation_FE93PA",
+    "slideshow_HHnnWV",
+    "black_friday_gift_sets_DN9bQT",
+    "black_friday_product_grid_a34dV3",
+    "black_friday_bracelet_sets_bpt3FW",
+    "1763087890ff327669",
+    "luck_draw_HkBAia",
+    "icon_group_C4fddH",
+    "multicolumn_HqFCFH",
+    "one_image_word_xrj8Va",
+    "one_image_word_c4kw8n",
+    "one_image_word_jkM9Nc",
+    "icon_group_Tpm7wQ",
+    "creators_reviews_dX7kz8",
+    "collapsible_content_AcjBtT",
+    "rich_text_7NVHGH"
+  ]
+}
