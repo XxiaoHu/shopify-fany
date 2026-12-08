@@ -179,73 +179,62 @@
   font: inherit;
 }
 
-.black-friday-product-grid .black-friday-gift-sets__badge {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 78px;
-  height: 69.333px;
-  pointer-events: none;
-}
-
 .black-friday-product-grid .black-friday-gift-sets__card {
   position: relative;
 }
 
-.black-friday-product-grid .black-friday-gift-sets__badge-desktop,
-.black-friday-product-grid .black-friday-gift-sets__badge-mobile {
+.black-friday-product-grid .black-friday-gift-sets__badge {
   position: absolute;
-  inset: 0;
+  top: 0;
+  left: 0;
+  width: 64px;
+  height: 67px;
+  pointer-events: none;
 }
 
-.black-friday-product-grid .black-friday-gift-sets__badge-mobile {
-  display: none;
+.black-friday-product-grid .black-friday-product-grid__corner-art {
+  position: relative;
+  width: 64px;
+  height: 67px;
+  transform-origin: top left;
 }
 
-.black-friday-product-grid .black-friday-gift-sets__badge-shadow,
-.black-friday-product-grid .black-friday-gift-sets__badge-base {
+.black-friday-product-grid .black-friday-product-grid__corner-base {
   position: absolute;
+  top: 0;
   left: 0;
   display: block;
   max-width: none;
 }
 
-.black-friday-product-grid .black-friday-gift-sets__badge-shadow {
-  top: 3.47px;
-}
-
-.black-friday-product-grid .black-friday-gift-sets__badge-base {
-  top: 0;
-}
-
-.black-friday-product-grid .black-friday-gift-sets__badge-fill {
+.black-friday-product-grid .black-friday-product-grid__corner-fold {
   position: absolute;
-  top: 1.73px;
-  left: 1.73px;
-  width: 74.533px;
-  height: 61.533px;
+  top: 49.108px;
+  left: 32.096px;
+  display: block;
+  max-width: none;
 }
 
-.black-friday-product-grid .black-friday-gift-sets__badge-amount,
-.black-friday-product-grid .black-friday-gift-sets__badge-label {
+.black-friday-product-grid .black-friday-product-grid__corner-amount,
+.black-friday-product-grid .black-friday-product-grid__corner-label {
   position: absolute;
   left: 0;
-  width: 100%;
+  width: 64px;
   color: #fff;
   font-family: Merriweather, serif;
-  font-weight: 900;
   line-height: 1;
   text-align: center;
-  text-shadow: 0 0.867px 1.733px #b66820;
+  text-shadow: 0 0.5px 1px #000;
 }
 
-.black-friday-product-grid .black-friday-gift-sets__badge-amount {
-  top: 10.933px;
+.black-friday-product-grid .black-friday-product-grid__corner-amount {
+  top: 9px;
   font-size: 25px;
+  font-weight: 900;
 }
 
-.black-friday-product-grid .black-friday-gift-sets__badge-label {
-  top: 37.133px;
+.black-friday-product-grid .black-friday-product-grid__corner-label {
+  top: 35.2px;
   font-size: 14px;
   font-weight: 700;
 }
@@ -346,37 +335,12 @@
   }
 
   .black-friday-product-grid .black-friday-gift-sets__badge {
-    width: 42px;
-    height: 37.333px;
+    width: 34.462px;
+    height: 36.077px;
   }
 
-  .black-friday-product-grid .black-friday-gift-sets__badge-desktop {
-    display: none;
-  }
-
-  .black-friday-product-grid .black-friday-gift-sets__badge-mobile {
-    display: block;
-  }
-
-  .black-friday-product-grid .black-friday-gift-sets__badge-shadow {
-    top: 1.867px;
-  }
-
-  .black-friday-product-grid .black-friday-gift-sets__badge-fill {
-    top: 0.933px;
-    left: 0.933px;
-    width: 40.133px;
-    height: 33.133px;
-  }
-
-  .black-friday-product-grid .black-friday-gift-sets__badge-amount {
-    top: 6.067px;
-    font-size: 13.462px;
-  }
-
-  .black-friday-product-grid .black-friday-gift-sets__badge-label {
-    top: 20.174px;
-    font-size: 7.538px;
+  .black-friday-product-grid .black-friday-product-grid__corner-art {
+    transform: scale(0.538462);
   }
 }
 

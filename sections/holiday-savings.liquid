@@ -1,0 +1,400 @@
+{{ 'holiday-savings.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign fallback_image = section.settings.desktop_image | default: section.settings.mobile_image
+  assign image_alt = section.settings.image_alt | default: fallback_image.alt
+  assign total = section.settings.gift_total | default: 200 | at_least: 0
+  assign claimed = section.settings.gift_claimed | default: 0 | at_least: 0 | at_most: total
+  assign percent = 0
+  if total > 0
+    assign percent = claimed | times: 100.0 | divided_by: total
+  endif
+-%}
+<section id="HolidaySavings-{{ section.id }}" class="holiday-savings"
+ {% if section.settings.navigation_anchor != blank %}data-navigation-anchor="{{ section.settings.navigation_anchor | handleize | escape }}"{% endif %}
+ style="--hs-background: {{ section.settings.background }};--hs-heading-color: {{ section.settings.heading_color }};--hs-text-color: {{ section.settings.text_color }};--hs-gift-background: {{ section.settings.gift_background }};--hs-gift-color: {{ section.settings.gift_color }};--hs-highlight-color: {{ section.settings.highlight_color }};--hs-desktop-heading-size: {{ section.settings.desktop_heading_size }}px;--hs-mobile-heading-size: {{ section.settings.mobile_heading_size }}px;--hs-desktop-gift-heading-size: {{ section.settings.desktop_gift_heading_size }}px;--hs-mobile-gift-heading-size: {{ section.settings.mobile_gift_heading_size }}px;--hs-desktop-padding-top: {{ section.settings.desktop_padding_top }}px;--hs-desktop-padding-bottom: {{ section.settings.desktop_padding_bottom }}px;--hs-mobile-padding-top: {{ section.settings.mobile_padding_top }}px;--hs-mobile-padding-bottom: {{ section.settings.mobile_padding_bottom }}px;--hs-desktop-description-width: {{ section.settings.desktop_description_width }}px;--hs-mobile-description-width: {{ section.settings.mobile_description_width }}px;--hs-desktop-gift-description-width: {{ section.settings.desktop_gift_description_width }}px;--hs-mobile-gift-description-width: {{ section.settings.mobile_gift_description_width }}px;--hs-desktop-cards-gift-gap: {{ section.settings.desktop_cards_gift_gap }}px;--hs-mobile-cards-gift-gap: {{ section.settings.mobile_cards_gift_gap }}px;--hs-progress: {{ percent }}%;">
+ <div class="holiday-savings__inner">
+  {% if section.settings.heading != blank %}<h2 class="holiday-savings__heading">{{ section.settings.heading | escape }}</h2>{% endif %}
+  {% if section.settings.description != blank %}<div class="holiday-savings__description rte">{{ section.settings.description }}</div>{% endif %}
+  <div class="holiday-savings__cards">
+   {% for block in section.blocks %}
+    {% if block.settings.image != blank or request.design_mode %}
+      <div class="holiday-savings__card" {{ block.shopify_attributes }}>
+        {% if block.settings.image != blank %}
+          {%- assign card_alt = block.settings.image_alt | default: block.settings.image.alt -%}
+          {{
+            block.settings.image
+            | image_url: width: 1200
+            | image_tag:
+              class: 'holiday-savings__card-image',
+              widths: '180, 360, 540, 750, 1000, 1200',
+              sizes: '(max-width: 749px) calc((100vw - 43px) / 2), (max-width: 1068px) calc(100vw - 400px), (max-width: 1400px) calc((100vw - 416px) / 2), calc((100vw - 448px) / 4)',
+              loading: 'lazy',
+              alt: card_alt
+          }}
+        {% else %}
+          {{ 'image' | placeholder_svg_tag: 'holiday-savings__card-placeholder' }}
+        {% endif %}
+      </div>
+    {% endif %}
+   {% endfor %}
+  </div>
+  {% if section.settings.show_gift %}
+  <div class="holiday-savings__gift">
+   <div class="holiday-savings__visual">
+   {% if fallback_image != blank %}
+    <picture>
+     {% if section.settings.mobile_image != blank %}<source media="(max-width: 749px)" srcset="{{ section.settings.mobile_image | image_url: width: 400 }} 400w, {{ section.settings.mobile_image | image_url: width: 800 }} 800w" sizes="calc(100vw - 32px)">{% endif %}
+     {{ fallback_image | image_url: width: 1600 | image_tag: widths: '400, 600, 800, 1200, 1600', sizes: '(max-width: 749px) calc(100vw - 32px), calc((100vw - 400px) / 2)', loading: 'lazy', alt: image_alt }}
+    </picture>
+   {% else %}
+    <div class="holiday-savings__default-image"><img src="{{ 'holiday-savings-gifts.png' | asset_url }}" width="894" height="654" alt="{{ section.settings.image_alt | escape }}" loading="lazy"></div>
+   {% endif %}
+   </div>
+   <div class="holiday-savings__gift-copy">
+    {% if section.settings.gift_heading != blank %}<h3 class="holiday-savings__gift-heading">{{ section.settings.gift_heading | escape }}</h3>{% endif %}
+    {% if section.settings.gift_description != blank %}<div class="holiday-savings__gift-description rte">{{ section.settings.gift_description }}</div>{% endif %}
+    {% if total > 0 %}
+    <div class="holiday-savings__progress" role="progressbar" aria-label="{{ section.settings.gift_heading | escape }}" aria-valuemin="0" aria-valuemax="{{ total }}" aria-valuenow="{{ claimed }}">
+     <div class="holiday-savings__track"><span class="holiday-savings__fill"></span></div>
+     <span class="holiday-savings__count">{{ claimed }} / {{ total }}</span>
+    </div>
+    {% endif %}
+   </div>
+  </div>
+  {% endif %}
+ </div>
+</section>
+
+{% schema %}
+{
+  "name": "节日优惠与赠礼",
+  "settings": [
+    {
+      "type": "header",
+      "content": "内容"
+    },
+    {
+      "type": "text",
+      "id": "navigation_anchor",
+      "label": "导航锚点",
+      "info": "与导航栏目标锚点填写相同值，不含 #；同页各实例使用不同值。",
+      "default": "gift-sets"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "标题",
+      "default": "Spend More, Save More"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "说明",
+      "default": "<p>Spend $149 and save $20, spend $199 and save $40, spend $249 and save $60, or spend $299 and save $75.</p><p>No code needed—your savings will be automatically applied at checkout!</p>"
+    },
+    {
+      "type": "header",
+      "content": "赠礼"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_gift",
+      "label": "显示赠礼区域",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "gift_heading",
+      "label": "赠礼标题",
+      "default": "CHRISTMAS  FREE  GIFT"
+    },
+    {
+      "type": "richtext",
+      "id": "gift_description",
+      "label": "赠礼说明",
+      "info": "加粗文字显示为高亮色。",
+      "default": "<p>The first <strong>200</strong> customers to purchase a FANY Luna Leather Small Smartwatch will receive a <strong>Free</strong> 14K Gold-Plated Mother-of-Pearl Butterfly Bracelet!</p>"
+    },
+    {
+      "type": "image_picker",
+      "id": "desktop_image",
+      "label": "PC 图片"
+    },
+    {
+      "type": "image_picker",
+      "id": "mobile_image",
+      "label": "移动端图片",
+      "info": "留空使用 PC 图片；图片以原始比例显示。"
+    },
+    {
+      "type": "text",
+      "id": "image_alt",
+      "label": "图片替代文字"
+    },
+    {
+      "type": "number",
+      "id": "gift_total",
+      "label": "赠礼总名额",
+      "default": 200
+    },
+    {
+      "type": "number",
+      "id": "gift_claimed",
+      "label": "已领取名额",
+      "info": "手动维护，不关联订单库存。负值按 0，超过总量按总量显示。",
+      "default": 116
+    },
+    {
+      "type": "header",
+      "content": "说明文字宽度"
+    },
+    {
+      "type": "range",
+      "id": "desktop_description_width",
+      "label": "PC 顶部说明最大宽度",
+      "min": 200,
+      "max": 1608,
+      "step": 16,
+      "unit": "px",
+      "default": 952
+    },
+    {
+      "type": "range",
+      "id": "mobile_description_width",
+      "label": "移动端顶部说明最大宽度",
+      "min": 160,
+      "max": 600,
+      "step": 8,
+      "unit": "px",
+      "default": 600
+    },
+    {
+      "type": "range",
+      "id": "desktop_gift_description_width",
+      "label": "PC 赠礼说明最大宽度",
+      "min": 200,
+      "max": 1000,
+      "step": 8,
+      "unit": "px",
+      "default": 600
+    },
+    {
+      "type": "range",
+      "id": "mobile_gift_description_width",
+      "label": "移动端赠礼说明最大宽度",
+      "min": 160,
+      "max": 600,
+      "step": 8,
+      "unit": "px",
+      "default": 312
+    },
+    {
+      "type": "paragraph",
+      "content": "文字保持居中；可用空间不足时自动收缩，不会超出屏幕。"
+    },
+    {
+      "type": "header",
+      "content": "优惠卡片与赠礼区域间距"
+    },
+    {
+      "type": "range",
+      "id": "desktop_cards_gift_gap",
+      "label": "PC 卡片到赠礼区域间距",
+      "min": 0,
+      "max": 300,
+      "step": 4,
+      "unit": "px",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "mobile_cards_gift_gap",
+      "label": "移动端卡片到赠礼区域间距",
+      "min": 0,
+      "max": 300,
+      "step": 4,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "header",
+      "content": "颜色"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "背景",
+      "default": "#FDEEE7"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "标题",
+      "default": "#1E0E06"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "说明",
+      "default": "#686766"
+    },
+    {
+      "type": "color_background",
+      "id": "gift_background",
+      "label": "赠礼背景",
+      "default": "linear-gradient(90deg, #ae2d32 0%, #ac2e2e 51.6%, #e27163 100%)"
+    },
+    {
+      "type": "color",
+      "id": "gift_color",
+      "label": "赠礼文字",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "highlight_color",
+      "label": "赠礼高亮",
+      "default": "#FFEB7B"
+    },
+    {
+      "type": "header",
+      "content": "PC 与移动端字号"
+    },
+    {
+      "type": "range",
+      "id": "desktop_heading_size",
+      "label": "PC 标题",
+      "min": 16,
+      "max": 48,
+      "step": 1,
+      "unit": "px",
+      "default": 28
+    },
+    {
+      "type": "range",
+      "id": "mobile_heading_size",
+      "label": "移动标题",
+      "min": 16,
+      "max": 48,
+      "step": 1,
+      "unit": "px",
+      "default": 24
+    },
+    {
+      "type": "range",
+      "id": "desktop_gift_heading_size",
+      "label": "PC 赠礼标题",
+      "min": 16,
+      "max": 48,
+      "step": 1,
+      "unit": "px",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "mobile_gift_heading_size",
+      "label": "移动赠礼标题",
+      "min": 16,
+      "max": 48,
+      "step": 1,
+      "unit": "px",
+      "default": 24
+    },
+    {
+      "type": "header",
+      "content": "上下间距"
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_top",
+      "label": "PC 上间距",
+      "min": 0,
+      "max": 300,
+      "step": 4,
+      "unit": "px",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_bottom",
+      "label": "PC 下间距",
+      "min": 0,
+      "max": 300,
+      "step": 4,
+      "unit": "px",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "label": "移动端上间距",
+      "min": 0,
+      "max": 300,
+      "step": 4,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "label": "移动端下间距",
+      "min": 0,
+      "max": 300,
+      "step": 4,
+      "unit": "px",
+      "default": 40
+    }
+  ],
+  "blocks": [
+    {
+      "type": "deal",
+      "name": "优惠卡片",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "优惠卡片图片",
+          "info": "每个卡片单独上传完整图片（包含金额、文字与装饰）；按原图比例完整显示。"
+        },
+        {
+          "type": "text",
+          "id": "image_alt",
+          "label": "图片替代文字",
+          "info": "建议写明优惠金额及门槛，方便屏幕阅读器读取。"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "节日优惠与赠礼",
+      "blocks": [
+        {
+          "type": "deal",
+          "settings": {
+            "image_alt": "Spend $149, save $20"
+          }
+        },
+        {
+          "type": "deal",
+          "settings": {
+            "image_alt": "Spend $199, save $40"
+          }
+        },
+        {
+          "type": "deal",
+          "settings": {
+            "image_alt": "Spend $249, save $60"
+          }
+        },
+        {
+          "type": "deal",
+          "settings": {
+            "image_alt": "Spend $299, save $75"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

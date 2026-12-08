@@ -1,0 +1,47 @@
+.holiday-savings { background: var(--hs-background); color: var(--hs-heading-color); font-family: Lato, var(--font-body-family), sans-serif; padding: var(--hs-desktop-padding-top) 200px var(--hs-desktop-padding-bottom); scroll-margin-top: 160px; }
+.holiday-savings, .holiday-savings * { box-sizing: border-box; }
+.holiday-savings__inner { width: 100%; margin: auto; }
+.holiday-savings .holiday-savings__heading { font: 700 var(--hs-desktop-heading-size)/1.2 Lato, var(--font-body-family), sans-serif; color: inherit; text-align: center; margin: 0 0 10px; }
+.holiday-savings .holiday-savings__description { width: 100%; max-width: var(--hs-desktop-description-width, 952px); margin: auto; color: var(--hs-text-color); text-align: center; font-size: 16px; line-height: 1.5; }
+.holiday-savings .rte p { margin: 0; font: inherit; color: inherit; }
+.holiday-savings__cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; padding: 40px 0 0; }
+.holiday-savings__card { min-width: 0; }
+.holiday-savings .holiday-savings__card-image { display: block; width: 100%; height: auto; }
+.holiday-savings .holiday-savings__card-placeholder { display: block; width: 100%; aspect-ratio: 368 / 210; background: #f4f4f4; }
+.holiday-savings__gift { margin-top: var(--hs-desktop-cards-gift-gap, 80px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); border-radius: 12px; overflow: hidden; background: var(--hs-gift-background); }
+.holiday-savings__visual { min-width: 0; }
+.holiday-savings__visual picture { display: block; height: 100%; }
+.holiday-savings__visual picture img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.holiday-savings__default-image { position: relative; height: 100%; min-height: 440px; overflow: hidden; }
+.holiday-savings .holiday-savings__default-image img { position: absolute; width: 288.7%; max-width: none; height: 361.34%; left: -51.7%; top: -251.43%; transform: scaleX(-1); }
+.holiday-savings__gift-copy { min-width: 0; padding: 60px; display: flex; flex-direction: column; justify-content: center; gap: 24px; text-align: center; color: var(--hs-gift-color); }
+.holiday-savings .holiday-savings__gift-heading { margin: 0; color: var(--hs-highlight-color); font: 700 var(--hs-desktop-gift-heading-size)/1.2 Lato, var(--font-body-family), sans-serif; text-shadow: 0 2px 2px #0004; }
+.holiday-savings__gift-description { width: 100%; max-width: var(--hs-desktop-gift-description-width, 600px); margin: 0 auto; overflow-wrap: anywhere; font-size: 20px; line-height: 1.5; color: inherit; }
+.holiday-savings__gift-description strong { color: var(--hs-highlight-color); font-size: 1.2em; }
+.holiday-savings__progress { width: 100%; }
+.holiday-savings__track { position: relative; height: 12px; border-radius: 100px; background: #fff; margin: 8px 0 24px; }
+.holiday-savings__fill { position: absolute; left: 0; top: 0; width: var(--hs-progress); height: 12px; border-radius: inherit; background: #ffce30 url("holiday-savings-progress-fill.svg") center 43% / 132% 600% no-repeat; box-shadow: 0 0 20px #ffd23e; }
+.holiday-savings__fill::after { box-sizing: border-box; content: ''; position: absolute; right: -14px; top: -8px; width: 28px; height: 28px; border: 6px solid #fff; border-radius: 50%; background: #1b674b; box-shadow: 0 4px 8px #0003; }
+.holiday-savings__count { display: inline-block; background: #1b674b; color: #fff; padding: 8px; border-radius: 4px; font: 700 24px/1 Merriweather, var(--font-heading-family), serif; }
+@media (min-width: 750px) and (max-width: 1400px) {
+ .holiday-savings__cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+ .holiday-savings__gift-copy { padding: 32px 24px; }
+ .holiday-savings__gift { grid-template-columns: minmax(0, 1fr); }
+ .holiday-savings__default-image { min-height: 0; aspect-ratio: 752 / 440; }
+}
+@media (max-width: 749px) {
+ .holiday-savings { padding: var(--hs-mobile-padding-top) 16px var(--hs-mobile-padding-bottom); }
+ .holiday-savings .holiday-savings__description { max-width: var(--hs-mobile-description-width, 600px); }
+ .holiday-savings .holiday-savings__heading { font-size: var(--hs-mobile-heading-size); }
+ .holiday-savings__cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 11px; padding: 20px 0 0; }
+ .holiday-savings__gift { margin-top: var(--hs-mobile-cards-gift-gap, 20px); grid-template-columns: minmax(0, 1fr); border-radius: 8px; }
+ .holiday-savings__default-image { min-height: 0; aspect-ratio: 361 / 211; }
+ .holiday-savings__visual picture img { height: auto; }
+ .holiday-savings__gift-copy { min-height: 340px; padding: 32px 24px; }
+ .holiday-savings .holiday-savings__gift-heading { font-size: var(--hs-mobile-gift-heading-size); }
+ .holiday-savings__gift-description { max-width: var(--hs-mobile-gift-description-width, 312px); font-size: 16px; }
+}
+
+@media (min-width: 750px) and (max-width: 1068px) {
+ .holiday-savings__cards { grid-template-columns: minmax(0, 1fr); }
+}

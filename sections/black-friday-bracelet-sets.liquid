@@ -47,7 +47,7 @@
   <div class="black-friday-bracelet-sets__cards">
     {%- for block in section.blocks -%}
       {%- if block.settings.product != blank or block.settings.variant_id != blank or request.design_mode -%}
-        {% render 'black-friday-gift-sets-card', block: block, section: section, card_layout: 'horizontal' %}
+        {% render 'black-friday-gift-sets-card', block: block, section: section, card_layout: 'horizontal', corner_badge: true %}
       {%- endif -%}
     {%- endfor -%}
   </div>

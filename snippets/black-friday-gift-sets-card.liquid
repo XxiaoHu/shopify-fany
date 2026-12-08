@@ -156,6 +156,21 @@
   </div>
   {%- if block.settings.show_badge and badge_amount != blank -%}
     <div class="black-friday-gift-sets__badge" data-bfgs-badge>
+      {%- if card_layout == 'grid' -%}
+        <div class="black-friday-product-grid__corner-art">
+          <img class="black-friday-product-grid__corner-base" src="{{ 'black-friday-product-grid-corner-base.svg' | asset_url }}" width="64" height="67" alt="" loading="lazy" aria-hidden="true">
+          <img class="black-friday-product-grid__corner-fold" src="{{ 'black-friday-product-grid-corner-fold.svg' | asset_url }}" width="31.9039" height="17.8921" alt="" loading="lazy" aria-hidden="true">
+          <span class="black-friday-product-grid__corner-amount">{{ badge_amount | escape }}</span>
+          <span class="black-friday-product-grid__corner-label">{{ section.settings.off_label | escape }}</span>
+        </div>
+      {%- elsif corner_badge -%}
+        <div class="black-friday-bracelet-sets__corner-art">
+          <img class="black-friday-bracelet-sets__corner-base" src="{{ 'black-friday-product-grid-corner-base.svg' | asset_url }}" width="64" height="67" alt="" loading="lazy" aria-hidden="true">
+          <img class="black-friday-bracelet-sets__corner-fold" src="{{ 'black-friday-product-grid-corner-fold.svg' | asset_url }}" width="31.9039" height="17.8921" alt="" loading="lazy" aria-hidden="true">
+          <span class="black-friday-bracelet-sets__corner-amount">{{ badge_amount | escape }}</span>
+          <span class="black-friday-bracelet-sets__corner-label">{{ section.settings.off_label | escape }}</span>
+        </div>
+      {%- else -%}
       {%- if card_layout == 'grid' or card_layout == 'horizontal' -%}
       <div class="black-friday-gift-sets__badge-desktop" aria-hidden="true">
         <img class="black-friday-gift-sets__badge-shadow" src="{{ 'black-friday-gift-sets-badge-mobile-shadow.svg' | asset_url }}" width="78" height="66" alt="" loading="lazy">
@@ -181,6 +196,7 @@
       {%- endif -%}
       <span class="black-friday-gift-sets__badge-amount">{{ badge_amount | escape }}</span>
       <span class="black-friday-gift-sets__badge-label">{{ section.settings.off_label | escape }}</span>
+      {%- endif -%}
     </div>
   {%- endif -%}
   <div class="black-friday-gift-sets__copy">

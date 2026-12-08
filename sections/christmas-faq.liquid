@@ -1,0 +1,383 @@
+{{ 'christmas-faq.css' | asset_url | stylesheet_tag }}
+<section
+  id="ChristmasFaq-{{ section.id }}"
+  class="christmas-faq"
+  {% if section.settings.navigation_anchor != blank %}data-navigation-anchor="{{ section.settings.navigation_anchor | handleize | escape }}"{% endif %}
+  style="
+    --cf-background: {{ section.settings.background }};
+    --cf-panel-background: {{ section.settings.panel_background }};
+    --cf-heading-color: {{ section.settings.heading_color }};
+    --cf-question-color: {{ section.settings.question_color }};
+    --cf-answer-color: {{ section.settings.answer_color }};
+    --cf-desktop-heading-size: {{ section.settings.desktop_heading_size }}px;
+    --cf-desktop-question-size: {{ section.settings.desktop_question_size }}px;
+    --cf-desktop-answer-size: {{ section.settings.desktop_answer_size }}px;
+    --cf-desktop-heading-gap: {{ section.settings.desktop_heading_gap }}px;
+    --cf-desktop-item-gap: {{ section.settings.desktop_item_gap }}px;
+    --cf-desktop-answer-gap: {{ section.settings.desktop_answer_gap }}px;
+    --cf-mobile-heading-size: {{ section.settings.mobile_heading_size }}px;
+    --cf-mobile-question-size: {{ section.settings.mobile_question_size }}px;
+    --cf-mobile-answer-size: {{ section.settings.mobile_answer_size }}px;
+    --cf-mobile-heading-gap: {{ section.settings.mobile_heading_gap }}px;
+    --cf-mobile-item-gap: {{ section.settings.mobile_item_gap }}px;
+    --cf-mobile-answer-gap: {{ section.settings.mobile_answer_gap }}px;
+    --cf-desktop-padding-top: {{ section.settings.desktop_padding_top }}px;
+    --cf-desktop-padding-bottom: {{ section.settings.desktop_padding_bottom }}px;
+    --cf-mobile-padding-top: {{ section.settings.mobile_padding_top }}px;
+    --cf-mobile-padding-bottom: {{ section.settings.mobile_padding_bottom }}px;
+  "
+>
+  {% if section.settings.heading != blank %}
+    <h2 class="christmas-faq__heading">{{ section.settings.heading }}</h2>
+  {% endif %}
+  <div class="christmas-faq__panel">
+    {% for block in section.blocks %}
+      {% if block.settings.question != blank or request.design_mode %}
+        <details class="christmas-faq__item" id="ChristmasFaqItem-{{ section.id }}-{{ block.id }}" {% if block.settings.open_by_default %}open{% endif %} {{ block.shopify_attributes }}>
+          <summary class="christmas-faq__summary" id="ChristmasFaqSummary-{{ section.id }}-{{ block.id }}">
+            <h3 class="christmas-faq__question">{{ block.settings.question | escape }}</h3>
+            <span class="christmas-faq__icon christmas-faq__icon--plus" aria-hidden="true"></span>
+            <span class="christmas-faq__icon christmas-faq__icon--minus" aria-hidden="true"></span>
+          </summary>
+          {% if block.settings.answer != blank %}
+            <div class="christmas-faq__answer rte" role="region" aria-labelledby="ChristmasFaqSummary-{{ section.id }}-{{ block.id }}">{{ block.settings.answer }}</div>
+          {% endif %}
+        </details>
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "圣诞节 FAQ",
+  "tag": "section",
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": "内容"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "标题",
+      "default": "Frequently Asked Questions"
+    },
+    {
+      "type": "text",
+      "id": "navigation_anchor",
+      "label": "导航锚点",
+      "info": "与导航目标填写相同值，不含 #；同页各实例请使用不同锚点。",
+      "default": "faq"
+    },
+    {
+      "type": "header",
+      "content": "颜色"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "外层背景",
+      "default": "#FDEEE7"
+    },
+    {
+      "type": "color",
+      "id": "panel_background",
+      "label": "问答卡片背景",
+      "default": "#FCFAF9"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "标题颜色",
+      "default": "#1E0E06"
+    },
+    {
+      "type": "color",
+      "id": "question_color",
+      "label": "问题与图标颜色",
+      "default": "#1E0E06"
+    },
+    {
+      "type": "color",
+      "id": "answer_color",
+      "label": "回答颜色",
+      "default": "#686766"
+    },
+    {
+      "type": "header",
+      "content": "PC 字号与内容间距"
+    },
+    {
+      "type": "range",
+      "id": "desktop_heading_size",
+      "label": "PC 标题字号",
+      "min": 12,
+      "max": 48,
+      "step": 1,
+      "unit": "px",
+      "default": 28
+    },
+    {
+      "type": "range",
+      "id": "desktop_question_size",
+      "label": "PC 问题字号",
+      "min": 12,
+      "max": 48,
+      "step": 1,
+      "unit": "px",
+      "default": 18
+    },
+    {
+      "type": "range",
+      "id": "desktop_answer_size",
+      "label": "PC 回答字号",
+      "min": 12,
+      "max": 48,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "desktop_heading_gap",
+      "label": "PC 标题到卡片间距",
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "desktop_item_gap",
+      "label": "PC 问题组间距",
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "desktop_answer_gap",
+      "label": "PC 问题到回答间距",
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "unit": "px",
+      "default": 12
+    },
+    {
+      "type": "header",
+      "content": "移动端 字号与内容间距"
+    },
+    {
+      "type": "range",
+      "id": "mobile_heading_size",
+      "label": "移动端 标题字号",
+      "min": 12,
+      "max": 48,
+      "step": 1,
+      "unit": "px",
+      "default": 24
+    },
+    {
+      "type": "range",
+      "id": "mobile_question_size",
+      "label": "移动端 问题字号",
+      "min": 12,
+      "max": 48,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "mobile_answer_size",
+      "label": "移动端 回答字号",
+      "min": 12,
+      "max": 48,
+      "step": 1,
+      "unit": "px",
+      "default": 14
+    },
+    {
+      "type": "range",
+      "id": "mobile_heading_gap",
+      "label": "移动端 标题到卡片间距",
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "unit": "px",
+      "default": 24
+    },
+    {
+      "type": "range",
+      "id": "mobile_item_gap",
+      "label": "移动端 问题组间距",
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "mobile_answer_gap",
+      "label": "移动端 问题到回答间距",
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "unit": "px",
+      "default": 12
+    },
+    {
+      "type": "header",
+      "content": "上下间距"
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_top",
+      "label": "PC 上间距",
+      "min": 0,
+      "max": 300,
+      "step": 4,
+      "unit": "px",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "desktop_padding_bottom",
+      "label": "PC 下间距",
+      "min": 0,
+      "max": 300,
+      "step": 4,
+      "unit": "px",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "label": "移动端 上间距",
+      "min": 0,
+      "max": 300,
+      "step": 4,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "label": "移动端 下间距",
+      "min": 0,
+      "max": 300,
+      "step": 4,
+      "unit": "px",
+      "default": 40
+    }
+  ],
+  "blocks": [
+    {
+      "type": "question",
+      "name": "问答",
+      "settings": [
+        {
+          "type": "text",
+          "id": "question",
+          "label": "问题",
+          "default": "How does the FANY Luna smartwatch measure steps?"
+        },
+        {
+          "type": "richtext",
+          "id": "answer",
+          "label": "回答"
+        },
+        {
+          "type": "checkbox",
+          "id": "open_by_default",
+          "label": "默认展开",
+          "default": false
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "圣诞节 FAQ",
+      "blocks": [
+        {
+          "type": "question",
+          "settings": {
+            "question": "Who is FANY designed for, and why?",
+            "answer": "<p>FANY Luna is designed for women —Women move through life with a natural rhythm, shifting between different roles and experiences. Many smartwatches provide basic tracking, but FANY goes further— it’s tailored for every moment, adapts to your energy shifts, and seamlessly integrates into every facet of your lifestyle.</p>",
+            "open_by_default": true
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "How does FANY Luna measure heart rate?",
+            "answer": "<p>FANY Luna uses a Professional-grade sensor optical sensor to detect tiny changes in blood flow beneath your skin — capturing your heartbeats and the subtle expansion and contraction of blood vessels to measure heart rate precisely.</p><p>&nbsp;</p><p>It helps you see how your body responds through real moments of life:</p><p>the pressure of back-to-back meetings, the calm after yoga, the rush of family routines, or the quiet pause before sleep, reminding you to care for your body the way you care for everything else.</p>",
+            "open_by_default": true
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "How does the FANY Luna smartwatch measure blood oxygen？"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "How does the FANY Luna smartwatch measure steps?"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "How does the FANY Luna smartwatch measure steps?"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "How does the FANY Luna smartwatch measure steps?"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "How does the FANY Luna smartwatch measure steps?"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "How does the FANY Luna smartwatch measure steps?"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "How does the FANY Luna smartwatch measure steps?"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "How does the FANY Luna smartwatch measure steps?"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
