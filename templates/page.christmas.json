@@ -303,24 +303,28 @@
         "deal_rwnzAb": {
           "type": "deal",
           "settings": {
+            "image": "shopify://shop_images/Christmas12.webp",
             "image_alt": "Spend $149, save $20"
           }
         },
         "deal_cRNQPV": {
           "type": "deal",
           "settings": {
+            "image": "shopify://shop_images/Christmas11.webp",
             "image_alt": "Spend $199, save $40"
           }
         },
         "deal_VmqAD7": {
           "type": "deal",
           "settings": {
+            "image": "shopify://shop_images/Christmas10.webp",
             "image_alt": "Spend $249, save $60"
           }
         },
         "deal_YPiLdk": {
           "type": "deal",
           "settings": {
+            "image": "shopify://shop_images/Christmas9.webp",
             "image_alt": "Spend $299, save $75"
           }
         }
@@ -599,10 +603,10 @@
       "name": "黑五变体商品网格",
       "settings": {
         "navigation_anchor": "best-sellers",
-        "heading": "Early Black Friday Deals",
-        "description": "<p>Spend Less, Gift More. Buy 2 for 20% off, 3 or more for 25% off, and get a FREE Butterfly Bracelet ($39.99 value)</p><p>with every Leather Smartwatch purchase.</p>",
-        "mobile_heading": "Black Friday Gift Sets Are Here!",
-        "mobile_description": "<p>Spend Less, Gift More. Buy 2 for 20% off, 3 or more for 25% off, and get a FREE Butterfly Bracelet ($39.99 value) with every Leather Smartwatch purchase.</p>",
+        "heading": "&nbsp;<strong>Christmas Deals</strong>&nbsp;",
+        "description": "<p>Make Christmas More Special. Enjoy exclusive savings on FANY favorites! Get up to $75 OFF your order with our Spend More, Save More offer.</p>",
+        "mobile_heading": "&nbsp;<strong>Christmas Deals</strong>&nbsp;",
+        "mobile_description": "<p>Make Christmas More Special. Enjoy exclusive savings on FANY favorites! Get up to $75 OFF your order with our Spend More, Save More offer.</p>",
         "show_sparkles": true,
         "add_label": "Add to cart",
         "buy_label": "Buy Now",
@@ -759,9 +763,9 @@
       "settings": {
         "navigation_anchor": "butterfly-bracelet-set",
         "heading": "Butterfly Bracelet Gift Set",
-        "description": "<p>Make every moment special with FANY. Get our Butterfly Gift Set for just $99.99 this Black Friday and save $70!</p>",
-        "mobile_heading": "Black Friday Gift Sets Are Here!",
-        "mobile_description": "<p>Make every moment special with FANY. Get our Butterfly Gift Set for just $99.99 this Black Friday and save $70!</p>",
+        "description": "<p>Make Her Christmas Sparkle with FANY. Get our Butterfly Bracelet Gift Set for just <strong>$99.99</strong> this Christmas and save <strong>$70</strong>!</p>",
+        "mobile_heading": "&nbsp;Butterfly Bracelet Gift Set&nbsp;",
+        "mobile_description": "<p>Make Her Christmas Sparkle with FANY. Get our Butterfly Bracelet Gift Set for just <strong>$99.99</strong> this Christmas and save <strong>$70</strong>!</p>",
         "show_sparkles": true,
         "add_label": "Add to cart",
         "buy_label": "Buy Now",
