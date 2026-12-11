@@ -63,8 +63,8 @@
         "item_YqYQhR": {
           "type": "item",
           "settings": {
-            "text": "Gift Sets",
-            "target_anchor": "gift-sets",
+            "text": "Christmas Deals",
+            "target_anchor": "Christmas Deals",
             "mobile_line_height": 100
           }
         },
@@ -337,7 +337,7 @@
       ],
       "name": "节日优惠与赠礼",
       "settings": {
-        "navigation_anchor": "gift-sets",
+        "navigation_anchor": "Christmas Deals",
         "heading": "Spend More, Save More",
         "description": "<p>Spend $149 and save $20, spend $199 and save $40, spend $249 and save $60, or spend $299 and save $75.</p><p>No code needed—your savings will be automatically applied at checkout!</p>",
         "show_gift": true,
