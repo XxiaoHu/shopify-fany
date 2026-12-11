@@ -1383,13 +1383,14 @@
         "question_4nyht3": {
           "type": "question",
           "settings": {
-            "question": "How does the FANY Luna smartwatch measure steps?",
-            "answer": "",
+            "question": "What happens if I return an item from my order?",
+            "answer": "<p>If you return an item, your discount eligibility and refund amount may be recalculated based on the value of the items you keep and your final eligible order subtotal.</p>",
             "open_by_default": false
           }
         },
         "question_kVqed8": {
           "type": "question",
+          "disabled": true,
           "settings": {
             "question": "How does the FANY Luna smartwatch measure steps?",
             "answer": "",
@@ -1398,6 +1399,7 @@
         },
         "question_HmcbMf": {
           "type": "question",
+          "disabled": true,
           "settings": {
             "question": "How does the FANY Luna smartwatch measure steps?",
             "answer": "",
