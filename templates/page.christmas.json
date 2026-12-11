@@ -658,7 +658,7 @@
         "desktop_copy_gap": 10,
         "mobile_image_heading_gap": 10,
         "mobile_heading_description_gap": 10,
-        "mobile_header_cards_gap": 20,
+        "mobile_header_cards_gap": 40,
         "mobile_card_gap": 20,
         "mobile_copy_gap": 10,
         "desktop_column_gap": 16,
