@@ -603,9 +603,9 @@
       "name": "黑五变体商品网格",
       "settings": {
         "navigation_anchor": "best-sellers",
-        "heading": "&nbsp;<strong>Christmas Deals</strong>&nbsp;",
+        "heading": "&nbsp;Christmas Best Sellers&nbsp;",
         "description": "<p>Make Christmas More Special. Enjoy exclusive savings on FANY favorites! Get up to $75 OFF your order with our Spend More, Save More offer.</p>",
-        "mobile_heading": "&nbsp;<strong>Christmas Deals</strong>&nbsp;",
+        "mobile_heading": "&nbsp;Christmas Best Sellers&nbsp;",
         "mobile_description": "<p>Make Christmas More Special. Enjoy exclusive savings on FANY favorites! Get up to $75 OFF your order with our Spend More, Save More offer.</p>",
         "show_sparkles": true,
         "add_label": "Add to cart",
