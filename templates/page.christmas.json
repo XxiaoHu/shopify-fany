@@ -297,6 +297,75 @@
         "mobile_padding_bottom": 40
       }
     },
+    "holiday_savings_KKFf9t": {
+      "type": "holiday-savings",
+      "blocks": {
+        "deal_rwnzAb": {
+          "type": "deal",
+          "settings": {
+            "image_alt": "Spend $149, save $20"
+          }
+        },
+        "deal_cRNQPV": {
+          "type": "deal",
+          "settings": {
+            "image_alt": "Spend $199, save $40"
+          }
+        },
+        "deal_VmqAD7": {
+          "type": "deal",
+          "settings": {
+            "image_alt": "Spend $249, save $60"
+          }
+        },
+        "deal_YPiLdk": {
+          "type": "deal",
+          "settings": {
+            "image_alt": "Spend $299, save $75"
+          }
+        }
+      },
+      "block_order": [
+        "deal_rwnzAb",
+        "deal_cRNQPV",
+        "deal_VmqAD7",
+        "deal_YPiLdk"
+      ],
+      "name": "节日优惠与赠礼",
+      "settings": {
+        "navigation_anchor": "gift-sets",
+        "heading": "Spend More, Save More",
+        "description": "<p>Spend $149 and save $20, spend $199 and save $40, spend $249 and save $60, or spend $299 and save $75.</p><p>No code needed—your savings will be automatically applied at checkout!</p>",
+        "show_gift": true,
+        "gift_heading": "CHRISTMAS  FREE  GIFT",
+        "gift_description": "<p>The first <strong>200</strong> customers to purchase a FANY Luna Leather Small Smartwatch will receive a <strong>Free</strong> 14K Gold-Plated Mother-of-Pearl Butterfly Bracelet!</p>",
+        "desktop_image": "shopify://shop_images/Christmas7.webp",
+        "mobile_image": "shopify://shop_images/Christmas8.webp",
+        "image_alt": "",
+        "gift_total": 200,
+        "gift_claimed": 116,
+        "desktop_description_width": 952,
+        "mobile_description_width": 600,
+        "desktop_gift_description_width": 600,
+        "mobile_gift_description_width": 312,
+        "desktop_cards_gift_gap": 80,
+        "mobile_cards_gift_gap": 20,
+        "background": "#FDEEE7",
+        "heading_color": "#1E0E06",
+        "text_color": "#686766",
+        "gift_background": "linear-gradient(90deg, rgba(174, 45, 50, 1), rgba(172, 46, 46, 1) 51.6%, rgba(226, 113, 99, 1) 100%)",
+        "gift_color": "#FFFFFF",
+        "highlight_color": "#FFEB7B",
+        "desktop_heading_size": 28,
+        "mobile_heading_size": 24,
+        "desktop_gift_heading_size": 32,
+        "mobile_gift_heading_size": 24,
+        "desktop_padding_top": 80,
+        "desktop_padding_bottom": 80,
+        "mobile_padding_top": 40,
+        "mobile_padding_bottom": 40
+      }
+    },
     "black_friday_product_grid_a34dV3": {
       "type": "black-friday-product-grid",
       "blocks": {
@@ -1248,6 +1317,158 @@
         "padding_bottom": 36
       }
     },
+    "christmas_faq_J7BNka": {
+      "type": "christmas-faq",
+      "blocks": {
+        "question_erG4qH": {
+          "type": "question",
+          "settings": {
+            "question": "Who is FANY designed for, and why?",
+            "answer": "<p>FANY Luna is designed for women —Women move through life with a natural rhythm, shifting between different roles and experiences. Many smartwatches provide basic tracking, but FANY goes further— it’s tailored for every moment, adapts to your energy shifts, and seamlessly integrates into every facet of your lifestyle.</p>",
+            "open_by_default": true
+          }
+        },
+        "question_eAX7JU": {
+          "type": "question",
+          "settings": {
+            "question": "How does FANY Luna measure heart rate?",
+            "answer": "<p>FANY Luna uses a Professional-grade sensor optical sensor to detect tiny changes in blood flow beneath your skin — capturing your heartbeats and the subtle expansion and contraction of blood vessels to measure heart rate precisely.</p><p>&nbsp;</p><p>It helps you see how your body responds through real moments of life:</p><p>the pressure of back-to-back meetings, the calm after yoga, the rush of family routines, or the quiet pause before sleep, reminding you to care for your body the way you care for everything else.</p>",
+            "open_by_default": true
+          }
+        },
+        "question_YLLMtg": {
+          "type": "question",
+          "settings": {
+            "question": "How does the FANY Luna smartwatch measure blood oxygen？",
+            "answer": "",
+            "open_by_default": false
+          }
+        },
+        "question_nhAWHW": {
+          "type": "question",
+          "settings": {
+            "question": "How does the FANY Luna smartwatch measure steps?",
+            "answer": "",
+            "open_by_default": false
+          }
+        },
+        "question_7qP8EC": {
+          "type": "question",
+          "settings": {
+            "question": "How does the FANY Luna smartwatch measure steps?",
+            "answer": "",
+            "open_by_default": false
+          }
+        },
+        "question_hLCeGC": {
+          "type": "question",
+          "settings": {
+            "question": "How does the FANY Luna smartwatch measure steps?",
+            "answer": "",
+            "open_by_default": false
+          }
+        },
+        "question_gBXBrV": {
+          "type": "question",
+          "settings": {
+            "question": "How does the FANY Luna smartwatch measure steps?",
+            "answer": "",
+            "open_by_default": false
+          }
+        },
+        "question_4nyht3": {
+          "type": "question",
+          "settings": {
+            "question": "How does the FANY Luna smartwatch measure steps?",
+            "answer": "",
+            "open_by_default": false
+          }
+        },
+        "question_kVqed8": {
+          "type": "question",
+          "settings": {
+            "question": "How does the FANY Luna smartwatch measure steps?",
+            "answer": "",
+            "open_by_default": false
+          }
+        },
+        "question_HmcbMf": {
+          "type": "question",
+          "settings": {
+            "question": "How does the FANY Luna smartwatch measure steps?",
+            "answer": "",
+            "open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "question_erG4qH",
+        "question_eAX7JU",
+        "question_YLLMtg",
+        "question_nhAWHW",
+        "question_7qP8EC",
+        "question_hLCeGC",
+        "question_gBXBrV",
+        "question_4nyht3",
+        "question_kVqed8",
+        "question_HmcbMf"
+      ],
+      "name": "圣诞节 FAQ",
+      "settings": {
+        "heading": "Frequently Asked Questions",
+        "navigation_anchor": "faq",
+        "background": "#FDEEE7",
+        "panel_background": "#FCFAF9",
+        "heading_color": "#1E0E06",
+        "question_color": "#1E0E06",
+        "answer_color": "#686766",
+        "desktop_heading_size": 28,
+        "desktop_question_size": 18,
+        "desktop_answer_size": 16,
+        "desktop_heading_gap": 40,
+        "desktop_item_gap": 40,
+        "desktop_answer_gap": 12,
+        "mobile_heading_size": 24,
+        "mobile_question_size": 16,
+        "mobile_answer_size": 14,
+        "mobile_heading_gap": 24,
+        "mobile_item_gap": 20,
+        "mobile_answer_gap": 12,
+        "desktop_padding_top": 80,
+        "desktop_padding_bottom": 80,
+        "mobile_padding_top": 40,
+        "mobile_padding_bottom": 40
+      }
+    },
+    "featured_collection_8dFWY4": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "",
+        "products_to_show": 4,
+        "title": "Featured collection",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "collapsible_content_AcjBtT": {
       "type": "collapsible-content",
       "blocks": {
@@ -1521,6 +1742,7 @@
     "black_friday_navigation_FE93PA",
     "slideshow_HHnnWV",
     "black_friday_gift_sets_DN9bQT",
+    "holiday_savings_KKFf9t",
     "black_friday_product_grid_a34dV3",
     "black_friday_bracelet_sets_bpt3FW",
     "1763087890ff327669",
@@ -1532,6 +1754,8 @@
     "one_image_word_jkM9Nc",
     "icon_group_Tpm7wQ",
     "creators_reviews_dX7kz8",
+    "christmas_faq_J7BNka",
+    "featured_collection_8dFWY4",
     "collapsible_content_AcjBtT",
     "rich_text_7NVHGH"
   ]
