@@ -354,12 +354,12 @@
         "mobile_gift_description_width": 424,
         "desktop_cards_gift_gap": 80,
         "mobile_cards_gift_gap": 20,
-        "background": "#FDEEE7",
-        "heading_color": "#1E0E06",
+        "background": "#fdeee7",
+        "heading_color": "#1e0e06",
         "text_color": "#686766",
         "gift_background": "linear-gradient(90deg, rgba(72, 14, 21, 1), rgba(96, 0, 18, 1) 100%, rgba(172, 46, 46, 1) 100%)",
-        "gift_color": "#FFFFFF",
-        "highlight_color": "#FFEB7B",
+        "gift_color": "#ffffff",
+        "highlight_color": "#ffeb7b",
         "desktop_heading_size": 28,
         "mobile_heading_size": 24,
         "desktop_gift_heading_size": 32,
@@ -1327,56 +1327,56 @@
         "question_erG4qH": {
           "type": "question",
           "settings": {
-            "question": "Who is FANY designed for, and why?",
-            "answer": "<p>FANY Luna is designed for women —Women move through life with a natural rhythm, shifting between different roles and experiences. Many smartwatches provide basic tracking, but FANY goes further— it’s tailored for every moment, adapts to your energy shifts, and seamlessly integrates into every facet of your lifestyle.</p>",
+            "question": "When does the Christmas Sale run?",
+            "answer": "<p>Our Christmas Sale runs from December 14 to December 25, 2026. Enjoy special holiday prices and extra savings on your favorite FANY styles!</p>",
             "open_by_default": true
           }
         },
         "question_eAX7JU": {
           "type": "question",
           "settings": {
-            "question": "How does FANY Luna measure heart rate?",
-            "answer": "<p>FANY Luna uses a Professional-grade sensor optical sensor to detect tiny changes in blood flow beneath your skin — capturing your heartbeats and the subtle expansion and contraction of blood vessels to measure heart rate precisely.</p><p>&nbsp;</p><p>It helps you see how your body responds through real moments of life:</p><p>the pressure of back-to-back meetings, the calm after yoga, the rush of family routines, or the quiet pause before sleep, reminding you to care for your body the way you care for everything else.</p>",
+            "question": "What discounts can I get during the Christmas Sale?",
+            "answer": "<p>Enjoy special markdowns on selected products, plus extra savings based on your cart subtotal:<br/><br/>Spend $149, Save $20<br/><br/>Spend $199, Save $40<br/><br/>Spend $249, Save $60<br/><br/>Spend $299, Save $75</p>",
             "open_by_default": true
           }
         },
         "question_YLLMtg": {
           "type": "question",
           "settings": {
-            "question": "How does the FANY Luna smartwatch measure blood oxygen？",
-            "answer": "",
+            "question": "Can I combine product discounts with the Spend More, Save More offer?",
+            "answer": "<p>Yes! You can enjoy both offers together. Selected products are already marked down, and you can unlock additional savings when your cart reaches the qualifying spend threshold.</p>",
             "open_by_default": false
           }
         },
         "question_nhAWHW": {
           "type": "question",
           "settings": {
-            "question": "How does the FANY Luna smartwatch measure steps?",
-            "answer": "",
+            "question": "Do I need a discount code to get the extra savings?",
+            "answer": "<p>No code is needed! Simply add your favorite items to your cart. Once your cart reaches the qualifying spend threshold, the discount will be automatically applied.</p>",
             "open_by_default": false
           }
         },
         "question_7qP8EC": {
           "type": "question",
           "settings": {
-            "question": "How does the FANY Luna smartwatch measure steps?",
-            "answer": "",
+            "question": "How does the Spend More, Save More offer work?",
+            "answer": "<p>The discount is based on your cart subtotal after product markdowns. Each order qualifies for only one discount tier:<br/><br/>Spend $149–$198.99, Save $20<br/><br/>Spend $199–$248.99, Save $40<br/><br/>Spend $249–$298.99, Save $60<br/><br/>Spend $299 or more, Save $75<br/><br/>Discount tiers cannot be combined. Only the highest qualifying discount will apply. However, the extra savings can be combined with product markdowns.</p>",
             "open_by_default": false
           }
         },
         "question_hLCeGC": {
           "type": "question",
           "settings": {
-            "question": "How does the FANY Luna smartwatch measure steps?",
-            "answer": "",
+            "question": "Does the Spend More, Save More offer apply to all products?",
+            "answer": "<p>Yes! The offer applies to all products available on the FANY website, not just selected Christmas Sale items.</p>",
             "open_by_default": false
           }
         },
         "question_gBXBrV": {
           "type": "question",
           "settings": {
-            "question": "How does the FANY Luna smartwatch measure steps?",
-            "answer": "",
+            "question": "Is shipping included in the minimum spend?",
+            "answer": "<p>All orders qualify for free shipping, so there are no shipping fees to worry about. Your discount eligibility is based on the product subtotal in your cart after markdowns.</p>",
             "open_by_default": false
           }
         },
@@ -1421,10 +1421,10 @@
       "settings": {
         "heading": "Frequently Asked Questions",
         "navigation_anchor": "faq",
-        "background": "#FDEEE7",
-        "panel_background": "#FCFAF9",
-        "heading_color": "#1E0E06",
-        "question_color": "#1E0E06",
+        "background": "#fdeee7",
+        "panel_background": "#fcfaf9",
+        "heading_color": "#1e0e06",
+        "question_color": "#1e0e06",
         "answer_color": "#686766",
         "desktop_heading_size": 28,
         "desktop_question_size": 18,
@@ -1446,6 +1446,7 @@
     },
     "featured_collection_8dFWY4": {
       "type": "featured-collection",
+      "disabled": true,
       "name": "t:sections.featured-collection.presets.name",
       "settings": {
         "collection": "",
@@ -1655,6 +1656,7 @@
         "collapsible_row_YpiDDn",
         "collapsible_row_7exWnC"
       ],
+      "disabled": true,
       "custom_css": [
         ".accordion {border-top: 0.1rem solid #f1eae8; border-bottom: 0.1rem solid #f1eae8;}",
         ".collapsible-content__heading {color: #f2d0ad;}"
