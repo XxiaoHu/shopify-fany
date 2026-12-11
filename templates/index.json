@@ -331,10 +331,10 @@
         "slide_RPrdQz": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/Black_Friday_banner1-pc.webp",
-            "mobile_image": "shopify://shop_images/Black_Friday_banner1-M.webp",
+            "image": "shopify://shop_images/Christmas-banner-pc_cdbbe33d-4d2a-4b44-a868-9ae3139500b3.webp",
+            "mobile_image": "shopify://shop_images/Christmas-banner-M_70ddd71d-e137-497f-9970-6d4722f279d1.webp",
             "image_overlay_opacity": 0,
-            "link": "https://fany.us/pages/black-friday",
+            "link": "https://fany.us/pages/christmas",
             "link_text": "",
             "link_target_blank": false,
             "desktop_layout_mode": "overlay",
