@@ -133,6 +133,13 @@
             "link": ""
           }
         },
+        "collection_tab_kp3eNA": {
+          "type": "collection_tab",
+          "settings": {
+            "collection": "sports-watch-for-women",
+            "link": ""
+          }
+        },
         "collection_tab_XgcXET": {
           "type": "collection_tab",
           "settings": {
@@ -150,6 +157,7 @@
       },
       "block_order": [
         "collection_tab_bjVDtj",
+        "collection_tab_kp3eNA",
         "collection_tab_XgcXET",
         "collection_tab_M9ykVN"
       ],
