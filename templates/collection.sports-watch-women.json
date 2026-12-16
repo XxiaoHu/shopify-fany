@@ -181,70 +181,21 @@
         "padding_bottom": 36
       }
     },
-    "1788356255cfa79169": {
-      "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_cf0287d_eygYeb": {
-          "type": "ai_gen_block_cf0287d",
-          "settings": {
-            "eyebrow": "Your Health, Your Way",
-            "heading": "Why Choose a Women's Smartwatch?",
-            "description": "A smartwatch can help simplify everyday routines by bringing health, fitness and useful notifications to your wrist. For women, comfort and size can be just as important as features. A smaller, lightweight smartwatch can be easier to wear throughout the day, while wellness tools can help you keep track of sleep, activity, stress and other personal trends.",
-            "cta_label": "",
-            "cta_link": "",
-            "card_1_image": "shopify://shop_images/FANY_Luna_Leather_banner-M.webp",
-            "card_1_category": "Style",
-            "card_1_title": "Lightweight Design",
-            "card_1_text": "A lightweight smartwatch can be more comfortable for all-day wear, especially during work, exercise, and sleep.",
-            "card_2_image": "shopify://shop_images/FANY_Luna_Leather_-_-M_2e828c45-d0b9-44c1-be35-f76627052969.webp",
-            "card_2_category": "Wellness",
-            "card_2_title": "Women's Wellness Tracking",
-            "card_2_text": "Look for features such as sleep, heart rate, stress and menstrual cycle tracking if wellness is an important part of your routine.",
-            "card_3_image": "shopify://shop_images/FANY-Luna-Silicone-PC_M-_4.webp",
-            "card_3_category": "Movement",
-            "card_3_title": "Fitness Tracking",
-            "card_3_text": "Workout modes can help track activities such as walking, running, cycling, yoga, and strength training.",
-            "card_4_image": "shopify://shop_images/FANY-Luna-Mocha_Brown-women-smart-watch-15.webp",
-            "card_4_category": "Mindset",
-            "card_4_title": "Smart Everyday Features",
-            "card_4_text": "Notifications, alarms, timers and other connected features can help reduce the need to check your phone throughout the day.",
-            "image_width": 360,
-            "image_height": 480,
-            "desktop_width_percent": 100,
-            "section_padding": 70,
-            "card_radius": 0,
-            "button_radius": 0,
-            "background_color": "#faf4f4",
-            "text_color": "#1e0e06",
-            "accent_color": "#9e7163",
-            "button_color": "#58443c",
-            "button_text_color": "#ffffff",
-            "heading_font": "lato_n4",
-            "body_font": "lato_n4"
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_cf0287d_eygYeb"
-      ],
-      "settings": {}
-    },
     "rich_text_7mUy6c": {
       "type": "rich-text",
       "blocks": {
         "heading_XVEwVK": {
           "type": "heading",
           "settings": {
-            "heading": "Why Choose FANY Luna Smartwatches? &nbsp;",
+            "heading": "What Can FANY Luna Track Beyond Workouts? &nbsp;",
             "heading_size": "h2",
-            "heading_width": 600
+            "heading_width": 700
           }
         },
         "text_fXYj77": {
           "type": "text",
           "settings": {
-            "text": "<h3>Compact Design for Everyday Wear</h3><p>FANY Luna features a 37.5mm round case and a slim profile designed for an understated appearance. Its published wrist fit range is 144–202mm, so measuring your wrist before ordering is important.</p><h3>Everyday Wellness and Activity Tracking</h3><p>FANY Luna provides features such as heart rate monitoring, sleep tracking, step counting, and menstrual cycle tracking, helping users review everyday wellness and activity patterns.</p><p>These measurements are intended for general wellness reference, not medical diagnosis.</p><h3>Workout Modes for Different Activities</h3><p>Record supported activities such as walking, running, yoga, and cycling. Choose the activities you actually use rather than judging a smartwatch only by the total number of available modes.</p><h3>Smart Notifications and Everyday Convenience</h3><p>Receive supported smartphone notifications and use everyday tools such as alarms and timers. Availability depends on your phone, app permissions, and device settings.</p><h3>Interchangeable Watch Bands</h3><p>FANY Luna supports compatible 16mm quick-release bands, giving you options for everyday wear, exercise, and dressier occasions.</p><p>Explore our <a href=\"https://fany.us/collections/bands\">FANY smartwatch bands</a> for additional styles.</p>",
+            "text": "<p>A sports smartwatch can also help you observe everyday activity and wellness patterns outside your exercise sessions.</p><p>FANY Luna offers features including heart rate monitoring, step counting, sleep tracking, and menstrual cycle tracking, alongside supported workout records.</p><p>These functions can help you review trends and develop a better understanding of your daily routines.</p><p>However, consumer smartwatch measurements are estimates and should not be used to diagnose medical conditions or make treatment decisions.</p><p>To learn more about everyday tracking features, explore the <a href=\"https://fany.us/blogs/wellness-fitness\">FANY Wellness & Fitness Guides</a>.</p>",
             "font_size": "f-18",
             "text_width": 800
           }
@@ -271,15 +222,15 @@
         "heading_E3pdTr": {
           "type": "heading",
           "settings": {
-            "heading": "How to Choose the Right Smartwatch for Women",
+            "heading": "GPS, Battery Life and Water Resistance &nbsp;",
             "heading_size": "h2",
-            "heading_width": 600
+            "heading_width": 700
           }
         },
         "text_UHcncP": {
           "type": "text",
           "settings": {
-            "text": "<p>When shopping for a women's smartwatch, start with the features and fit that matter most to your routine.</p><p><strong>Check the wrist size.</strong> A smaller case doesn't always mean a better fit. Compare your wrist circumference with the manufacturer's published band range.</p><p><strong>Consider your daily activities.</strong> If you exercise frequently, a silicone band may be more convenient. If you prefer classic everyday styling, leather could be a better match.</p><p><strong>Review smartphone compatibility.</strong> Confirm that the watch and companion app work with your phone and support the notifications you need.</p><p><strong>Look at the wellness features.</strong> Choose tracking functions you'll actually use, such as daily activity, heart rate, or sleep monitoring.</p><p><strong>Think about personalization.</strong> Interchangeable bands and customizable watch faces can make a smartwatch suitable for different occasions.</p><p>For more help choosing the right size, read our <a href=\"https://fany.us/blogs/wellness-fitness/best-smartwatch-for-small-wrists\">Smartwatch Guide for Small Wrists</a>.</p>",
+            "text": "<h3>Does FANY Luna Have Built-In GPS?</h3><p>No. FANY Luna does not have built-in GPS. Outdoor route and pace tracking rely on a compatible smartphone's GPS connection.</p><p>If you want to record running routes independently without carrying a phone, consider a dedicated GPS sports watch.</p><h3>How Long Does the Battery Last?</h3><p>FANY Luna is advertised with up to 10 days of battery life under specified usage conditions and approximately 1.5 hours of magnetic charging.</p><p>Actual battery life depends on display settings, monitoring frequency, notifications, and workout usage. Review the current product specifications for the applicable conditions.</p><h3>Can You Wear FANY Luna While Swimming?</h3><p>FANY Luna is advertised with an IP68 water-resistance rating and includes a pool-swimming workout mode.</p><p>However, a workout mode does not itself establish water resistance, and IP68 should not automatically be treated as a universal swimming certification. Follow the manufacturer's documented immersion conditions and swimming instructions.</p><p>Avoid exposing the watch to high-pressure water, hot showers, saunas, or diving conditions unless the manufacturer explicitly approves those uses.</p>",
             "font_size": "f-18",
             "text_width": 800
           }
@@ -288,6 +239,41 @@
       "block_order": [
         "heading_E3pdTr",
         "text_UHcncP"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52,
+        "block_width": 800
+      }
+    },
+    "rich_text_3tQcg7": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_8CUV9b": {
+          "type": "heading",
+          "settings": {
+            "heading": "Is FANY Luna the Right Sports Watch for You? &nbsp;",
+            "heading_size": "h2",
+            "heading_width": 600
+          }
+        },
+        "text_d8EnJk": {
+          "type": "text",
+          "settings": {
+            "text": "<p>FANY Luna may be a suitable choice if you're looking for:</p><ul><li>A compact women's fitness smartwatch for everyday activities.</li><li>Workout tracking for walking, gym sessions, yoga, or casual running.</li><li>A flexible silicone band for active routines.</li><li>Smartphone notifications and basic daily wellness features.</li><li>A fitness-oriented watch with a more understated appearance.</li></ul><p>It may not be the right choice if you need:</p><ul><li>Built-in GPS for phone-free route tracking.</li><li>Advanced running dynamics or detailed training-load analysis.</li><li>Independent maps and navigation.</li><li>A standard band that fits wrists below 144mm.</li></ul><p>For everyday workouts and casual fitness tracking, FANY Luna offers a practical combination of compact design and supported activity features. For specialist athletic training, compare the features of dedicated sports watches before purchasing.</p><p>Explore the <a href=\"https://fany.us/products/fany-luna-stylish-silicone-smartwatch-for-women\">FANY Luna Silicone Smartwatch</a> to review available colors and full product details.</p>",
+            "font_size": "f-18",
+            "text_width": 800
+          }
+        }
+      },
+      "block_order": [
+        "heading_8CUV9b",
+        "text_d8EnJk"
       ],
       "name": "t:sections.rich-text.presets.name",
       "settings": {
@@ -435,9 +421,9 @@
     "image_text_dL7gtd",
     "collection_tabs_gVPgFn",
     "product-grid",
-    "1788356255cfa79169",
     "rich_text_7mUy6c",
     "rich_text_hJa8hj",
+    "rich_text_3tQcg7",
     "collapsible_content_jmKYAg"
   ]
 }
