@@ -146,6 +146,20 @@
             "link": ""
           }
         },
+        "collection_tab_mVWQYp": {
+          "type": "collection_tab",
+          "settings": {
+            "collection": "leather-watches-for-women",
+            "link": ""
+          }
+        },
+        "collection_tab_Xygyky": {
+          "type": "collection_tab",
+          "settings": {
+            "collection": "sports-watch-for-women",
+            "link": ""
+          }
+        },
         "collection_tab_4ejJKH": {
           "type": "collection_tab",
           "settings": {
@@ -163,6 +177,8 @@
       },
       "block_order": [
         "collection_tab_J8qDRi",
+        "collection_tab_mVWQYp",
+        "collection_tab_Xygyky",
         "collection_tab_4ejJKH",
         "collection_tab_DxVymC"
       ],
