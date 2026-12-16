@@ -1,0 +1,429 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_description": false,
+        "show_collection_image": true,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "image_banner_zPR6f6": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/FANY_Luna_Smartwatch_2.webp",
+        "mobile_image": "shopify://shop_images/FANY_Luna_Smartwatch_1.webp",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "top-center",
+        "desktop_content_alignment": "center",
+        "text_width": 500,
+        "show_text_box": false,
+        "color_scheme": "scheme-3",
+        "stack_images_on_mobile": true,
+        "mobile_desktop_content_position": "middle-center",
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "rich_text_p3rThm": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_f9pRMJ": {
+          "type": "heading",
+          "settings": {
+            "heading": "FANY Luna SmartWatch",
+            "heading_size": "h2",
+            "heading_width": 600
+          }
+        },
+        "text_hVqAkD": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Dual styles, one perfect companion.<br/>Choose the soft, breathable sport silicone band for active days and effortless comfort, or the premium, elegant leather band for refined, timeless style.<br/>Slim design, long-lasting battery, and all-in-one women’s health monitoring—whether you’re working out or dressing up, FANY Luna complements your every look and every moment.</p>",
+            "font_size": "f-20",
+            "text_width": 800
+          }
+        }
+      },
+      "block_order": [
+        "heading_f9pRMJ",
+        "text_hVqAkD"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 30,
+        "padding_bottom": 52,
+        "block_width": 800
+      }
+    },
+    "breadcrumbs_section_LWT8b6": {
+      "type": "breadcrumbs-section",
+      "name": "面包屑导航",
+      "settings": {
+        "color_scheme": "",
+        "parent_label": "",
+        "parent_link": "",
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_left": 52,
+        "padding_right": 0,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 20,
+        "padding_left_mobile": 16,
+        "padding_right_mobile": 0,
+        "desktop_font_size": 16,
+        "mobile_font_size": 16
+      }
+    },
+    "image_text_dL7gtd": {
+      "type": "image-text",
+      "name": "上下结构图文",
+      "settings": {
+        "header": "<h1>Sports Watch for Women</h1>",
+        "text": "<p>Stay active with FANY Luna, a compact sports smartwatch for women designed for walking, gym workouts, yoga, running, and everyday movement.</p><p>Featuring a 37.5mm case, a flexible silicone band, and 120+ workout modes, FANY Luna helps you track supported activities while staying connected to your daily routine. Its 29.2g published weight and 144–202mm wrist-fit range make it worth considering for women who prefer a smaller fitness watch.</p>",
+        "img_first": true,
+        "img_has_back": false,
+        "text_alignment": "left",
+        "back_color": "",
+        "font_color": "#1e0e06",
+        "title_font_size": 28,
+        "text_font_size": 16,
+        "img_text_margin": 75,
+        "padding_top": 0,
+        "padding_bottom": 20,
+        "mobile_header": "<h1>Sports Watch for Women</h1>",
+        "mobile_text": "<p>Stay active with FANY Luna, a compact sports smartwatch for women designed for walking, gym workouts, yoga, running, and everyday movement.</p><p>Featuring a 37.5mm case, a flexible silicone band, and 120+ workout modes, FANY Luna helps you track supported activities while staying connected to your daily routine. Its 29.2g published weight and 144–202mm wrist-fit range make it worth considering for women who prefer a smaller fitness watch.</p>",
+        "mobile_img_first": true,
+        "mobile_img_has_back": false,
+        "mobile_text_alignment": "center",
+        "mobile_back_color": "",
+        "mobile_font_color": "#1e0e06",
+        "mobile_title_font_size": 24,
+        "mobile_text_font_size": 16,
+        "mobile_img_text_margin": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 20
+      }
+    },
+    "collection_tabs_gVPgFn": {
+      "type": "collection-tabs",
+      "blocks": {
+        "collection_tab_bjVDtj": {
+          "type": "collection_tab",
+          "settings": {
+            "collection": "all-products",
+            "link": ""
+          }
+        },
+        "collection_tab_XgcXET": {
+          "type": "collection_tab",
+          "settings": {
+            "collection": "accessories",
+            "link": ""
+          }
+        },
+        "collection_tab_M9ykVN": {
+          "type": "collection_tab",
+          "settings": {
+            "collection": "bands",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_tab_bjVDtj",
+        "collection_tab_XgcXET",
+        "collection_tab_M9ykVN"
+      ],
+      "name": "系列集合切换按钮",
+      "settings": {
+        "aria_label": "系列集合导航",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 20
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 12,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": false,
+        "filter_type": "horizontal",
+        "enable_sorting": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_7mUy6c": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_XVEwVK": {
+          "type": "heading",
+          "settings": {
+            "heading": "What Can FANY Luna Track Beyond Workouts? &nbsp;",
+            "heading_size": "h2",
+            "heading_width": 700
+          }
+        },
+        "text_fXYj77": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A sports smartwatch can also help you observe everyday activity and wellness patterns outside your exercise sessions.</p><p>FANY Luna offers features including heart rate monitoring, step counting, sleep tracking, and menstrual cycle tracking, alongside supported workout records.</p><p>These functions can help you review trends and develop a better understanding of your daily routines.</p><p>However, consumer smartwatch measurements are estimates and should not be used to diagnose medical conditions or make treatment decisions.</p><p>To learn more about everyday tracking features, explore the <a href=\"https://fany.us/blogs/wellness-fitness\">FANY Wellness & Fitness Guides</a>.</p>",
+            "font_size": "f-18",
+            "text_width": 800
+          }
+        }
+      },
+      "block_order": [
+        "heading_XVEwVK",
+        "text_fXYj77"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52,
+        "block_width": 800
+      }
+    },
+    "rich_text_hJa8hj": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_E3pdTr": {
+          "type": "heading",
+          "settings": {
+            "heading": "GPS, Battery Life and Water Resistance &nbsp;",
+            "heading_size": "h2",
+            "heading_width": 700
+          }
+        },
+        "text_UHcncP": {
+          "type": "text",
+          "settings": {
+            "text": "<h3>Does FANY Luna Have Built-In GPS?</h3><p>No. FANY Luna does not have built-in GPS. Outdoor route and pace tracking rely on a compatible smartphone's GPS connection.</p><p>If you want to record running routes independently without carrying a phone, consider a dedicated GPS sports watch.</p><h3>How Long Does the Battery Last?</h3><p>FANY Luna is advertised with up to 10 days of battery life under specified usage conditions and approximately 1.5 hours of magnetic charging.</p><p>Actual battery life depends on display settings, monitoring frequency, notifications, and workout usage. Review the current product specifications for the applicable conditions.</p><h3>Can You Wear FANY Luna While Swimming?</h3><p>FANY Luna is advertised with an IP68 water-resistance rating and includes a pool-swimming workout mode.</p><p>However, a workout mode does not itself establish water resistance, and IP68 should not automatically be treated as a universal swimming certification. Follow the manufacturer's documented immersion conditions and swimming instructions.</p><p>Avoid exposing the watch to high-pressure water, hot showers, saunas, or diving conditions unless the manufacturer explicitly approves those uses.</p>",
+            "font_size": "f-18",
+            "text_width": 800
+          }
+        }
+      },
+      "block_order": [
+        "heading_E3pdTr",
+        "text_UHcncP"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52,
+        "block_width": 800
+      }
+    },
+    "rich_text_3tQcg7": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_8CUV9b": {
+          "type": "heading",
+          "settings": {
+            "heading": "Is FANY Luna the Right Sports Watch for You? &nbsp;",
+            "heading_size": "h2",
+            "heading_width": 600
+          }
+        },
+        "text_d8EnJk": {
+          "type": "text",
+          "settings": {
+            "text": "<p>FANY Luna may be a suitable choice if you're looking for:</p><ul><li>A compact women's fitness smartwatch for everyday activities.</li><li>Workout tracking for walking, gym sessions, yoga, or casual running.</li><li>A flexible silicone band for active routines.</li><li>Smartphone notifications and basic daily wellness features.</li><li>A fitness-oriented watch with a more understated appearance.</li></ul><p>It may not be the right choice if you need:</p><ul><li>Built-in GPS for phone-free route tracking.</li><li>Advanced running dynamics or detailed training-load analysis.</li><li>Independent maps and navigation.</li><li>A standard band that fits wrists below 144mm.</li></ul><p>For everyday workouts and casual fitness tracking, FANY Luna offers a practical combination of compact design and supported activity features. For specialist athletic training, compare the features of dedicated sports watches before purchasing.</p><p>Explore the <a href=\"https://fany.us/products/fany-luna-stylish-silicone-smartwatch-for-women\">FANY Luna Silicone Smartwatch</a> to review available colors and full product details.</p>",
+            "font_size": "f-18",
+            "text_width": 800
+          }
+        }
+      },
+      "block_order": [
+        "heading_8CUV9b",
+        "text_d8EnJk"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52,
+        "block_width": 800
+      }
+    },
+    "collapsible_content_jmKYAg": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_f4cQeF": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "1.  What is a good sports watch for women?",
+            "icon": "none",
+            "row_content": "<p>A good women's sports watch should match the activities you do regularly, fit securely, and provide the tracking features you need. For casual fitness, a compact smartwatch with workout modes and activity tracking may be sufficient. For advanced running or navigation, consider a watch with built-in GPS and specialized training features.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_V4UKmN": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "2. Is FANY Luna good for gym workouts?",
+            "icon": "none",
+            "row_content": "<p>FANY Luna supports workout modes for strength training and cardio activities. It can help users record supported exercise sessions and review activity trends, although it does not replace dedicated training-analysis equipment.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_bqwYY3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "3. Can FANY Luna track running without a phone?",
+            "icon": "none",
+            "row_content": "<p>FANY Luna can record supported workout information, but it does not have built-in GPS. Outdoor route, distance, and pace tracking that depend on GPS require a compatible phone connection.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_yAgNVc": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "4. Is FANY Luna suitable for yoga and Pilates?",
+            "icon": "none",
+            "row_content": "<p>Yes. FANY Luna lists yoga and Pilates among its supported workout modes. It can be used to log sessions and review supported activity information.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_Ayz8B9": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "5. Is FANY Luna comfortable for small wrists?",
+            "icon": "none",
+            "row_content": "<p>FANY Luna has a 37.5mm case and a published wrist-fit range of 144–202mm. Comfort depends on the individual, and wrists below the published minimum are not guaranteed to fit the standard band.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_e3ink9": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "6. Is silicone better than leather for a sports watch?",
+            "icon": "none",
+            "row_content": "<p>Silicone is generally more practical for sweaty workouts because it tolerates moisture and frequent cleaning better than traditional leather. Leather may be preferable for classic everyday styling.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_f4cQeF",
+        "collapsible_row_V4UKmN",
+        "collapsible_row_bqwYY3",
+        "collapsible_row_yAgNVc",
+        "collapsible_row_Ayz8B9",
+        "collapsible_row_e3ink9"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "enable_black_friday_style": false,
+        "faq_navigation_anchor": "faq",
+        "faq_background": "#221008",
+        "faq_heading_color": "#ffffff",
+        "faq_question_color": "#ffffff",
+        "faq_answer_color": "#d4d4d4",
+        "faq_mobile_answer_color": "#ffffff",
+        "faq_heading_glow": true,
+        "faq_glow_color": "#ffb800",
+        "faq_glow_inner_color": "#fcc12b",
+        "faq_heading_size": 28,
+        "faq_mobile_heading_size": 24,
+        "faq_question_line_height": 120,
+        "faq_answer_line_height": 150,
+        "faq_desktop_heading_gap": 24,
+        "faq_mobile_heading_gap": 20,
+        "faq_desktop_item_gap": 40,
+        "faq_mobile_item_gap": 20,
+        "faq_desktop_answer_gap": 12,
+        "faq_mobile_answer_gap": 0,
+        "desktop_padding_top": 80,
+        "desktop_padding_bottom": 80,
+        "mobile_padding_top": 24,
+        "mobile_padding_bottom": 48,
+        "caption": "",
+        "heading": "FAQ",
+        "heading_size": "h2",
+        "heading_color": "#121212",
+        "heading_alignment": "center",
+        "heading_position": "inside",
+        "mobile_heading_size": 28,
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "hide_question_dividers": false,
+        "questions_padding_top": 0,
+        "questions_padding_bottom": 0,
+        "question_title_font_size": 18,
+        "question_title_font_weight": "700",
+        "answer_font_size": 16,
+        "answer_font_weight": "400",
+        "mobile_question_title_font_size": 16,
+        "mobile_question_title_font_weight": "700",
+        "mobile_answer_font_size": 14,
+        "mobile_answer_font_weight": "400",
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "image_banner_zPR6f6",
+    "rich_text_p3rThm",
+    "breadcrumbs_section_LWT8b6",
+    "image_text_dL7gtd",
+    "collection_tabs_gVPgFn",
+    "product-grid",
+    "rich_text_7mUy6c",
+    "rich_text_hJa8hj",
+    "rich_text_3tQcg7",
+    "collapsible_content_jmKYAg"
+  ]
+}
