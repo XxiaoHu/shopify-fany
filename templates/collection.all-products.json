@@ -140,6 +140,20 @@
     "collection_tabs_JLj3Ve": {
       "type": "collection-tabs",
       "blocks": {
+        "collection_tab_VmhfWE": {
+          "type": "collection_tab",
+          "settings": {
+            "collection": "sports-watch-for-women",
+            "link": ""
+          }
+        },
+        "collection_tab_dAet9G": {
+          "type": "collection_tab",
+          "settings": {
+            "collection": "leather-watches-for-women",
+            "link": ""
+          }
+        },
         "collection_tab_6tQdc6": {
           "type": "collection_tab",
           "settings": {
@@ -163,6 +177,8 @@
         }
       },
       "block_order": [
+        "collection_tab_VmhfWE",
+        "collection_tab_dAet9G",
         "collection_tab_6tQdc6",
         "collection_tab_BdgExJ",
         "collection_tab_e3i6iU"
@@ -204,7 +220,8 @@
             "heading": "1. Why Choose a FANY Smartwatch?",
             "icon": "none",
             "row_content": "<p>FANY smartwatches bring thoughtful wellness technology into an elegant, lightweight design made for women. Monitor your heart rate, sleep, blood oxygen, stress, mood, menstrual cycle, and daily activity, with 120+ fitness modes to support your active lifestyle. With up to 10 days of battery life, smart notifications, interchangeable bands, and IP68 water resistance, FANY keeps you connected and supported without compromising your personal style.</p>",
-            "page": ""
+            "page": "",
+            "faq_open_by_default": false
           }
         },
         "collapsible_row_G7YUWT": {
@@ -213,7 +230,8 @@
             "heading": "2. What wrist sizes does the FANY Luna fit?",
             "icon": "none",
             "row_content": "<p>FANY Luna measures 37.5 × 37.5 × 10.4 mm and fits wrists with a circumference of 144–202 mm, offering a comfortable fit for most women.</p>",
-            "page": ""
+            "page": "",
+            "faq_open_by_default": false
           }
         },
         "collapsible_row_RCBbk9": {
@@ -222,7 +240,8 @@
             "heading": "3. Can I easily change the FANY Luna watch bands?",
             "icon": "none",
             "row_content": "<p>Yes. FANY Luna features 16 mm quick-release bands that can be easily changed without any tools. Simply release the band and switch to your favorite silicone or leather style.</p>",
-            "page": ""
+            "page": "",
+            "faq_open_by_default": false
           }
         },
         "collapsible_row_fCycMa": {
@@ -231,7 +250,8 @@
             "heading": "4. Is the FANY Luna comfortable for sensitive skin?",
             "icon": "none",
             "row_content": "<p>Yes. FANY Luna bands are made from carefully selected, skin-friendly materials that meet our high standards for safety and comfort. From genuine cowhide leather to soft silicone, each band is designed to feel smooth, breathable, and comfortable for everyday wear.</p>",
-            "page": ""
+            "page": "",
+            "faq_open_by_default": false
           }
         },
         "collapsible_row_4tAJcF": {
@@ -240,7 +260,8 @@
             "heading": "5. Is the FANY Luna smartwatch waterproof?",
             "icon": "none",
             "row_content": "<p>Yes. FANY Luna features IP68 water resistance and is suitable for everyday wear, including swimming. Avoid hot water, saunas, hot tubs, and high-pressure water to help protect the watch.</p>",
-            "page": ""
+            "page": "",
+            "faq_open_by_default": false
           }
         },
         "collapsible_row_nt7yRd": {
@@ -249,7 +270,8 @@
             "heading": "6. Is the magnetic charger compatible with iPhones or other devices?",
             "icon": "none",
             "row_content": "<p>No. The <strong>600 mm Magnetic Fast Charger to USB-C Cable</strong> is designed specifically for charging the FANY Luna smartwatch and is <strong>not compatible with iPhones or other devices</strong>. Please use it only with your FANY Luna smartwatch.</p>",
-            "page": ""
+            "page": "",
+            "faq_open_by_default": false
           }
         },
         "collapsible_row_jVxLz3": {
@@ -258,7 +280,8 @@
             "heading": "7. How long does it take to fully charge the FANY Luna smartwatch?",
             "icon": "none",
             "row_content": "<p>FANY Luna features a magnetic fast-charging design and takes approximately 1.5 hours to fully charge. Once fully charged, it can provide up to 10 days of battery life, depending on usage.</p>",
-            "page": ""
+            "page": "",
+            "faq_open_by_default": false
           }
         }
       },
@@ -273,6 +296,30 @@
       ],
       "name": "t:sections.collapsible_content.presets.name",
       "settings": {
+        "enable_black_friday_style": false,
+        "faq_navigation_anchor": "faq",
+        "faq_background": "#221008",
+        "faq_heading_color": "#ffffff",
+        "faq_question_color": "#ffffff",
+        "faq_answer_color": "#d4d4d4",
+        "faq_mobile_answer_color": "#ffffff",
+        "faq_heading_glow": true,
+        "faq_glow_color": "#ffb800",
+        "faq_glow_inner_color": "#fcc12b",
+        "faq_heading_size": 28,
+        "faq_mobile_heading_size": 24,
+        "faq_question_line_height": 120,
+        "faq_answer_line_height": 150,
+        "faq_desktop_heading_gap": 24,
+        "faq_mobile_heading_gap": 20,
+        "faq_desktop_item_gap": 40,
+        "faq_mobile_item_gap": 20,
+        "faq_desktop_answer_gap": 12,
+        "faq_mobile_answer_gap": 0,
+        "desktop_padding_top": 80,
+        "desktop_padding_bottom": 80,
+        "mobile_padding_top": 24,
+        "mobile_padding_bottom": 48,
         "caption": "",
         "heading": "FAQ",
         "heading_size": "h2",
