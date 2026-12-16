@@ -1,0 +1,443 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_description": false,
+        "show_collection_image": true,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "image_banner_zPR6f6": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/FANY_Luna_Smartwatch_2.webp",
+        "mobile_image": "shopify://shop_images/FANY_Luna_Smartwatch_1.webp",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "top-center",
+        "desktop_content_alignment": "center",
+        "text_width": 500,
+        "show_text_box": false,
+        "color_scheme": "scheme-3",
+        "stack_images_on_mobile": true,
+        "mobile_desktop_content_position": "middle-center",
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "rich_text_p3rThm": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_f9pRMJ": {
+          "type": "heading",
+          "settings": {
+            "heading": "FANY Luna SmartWatch",
+            "heading_size": "h2",
+            "heading_width": 600
+          }
+        },
+        "text_hVqAkD": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Dual styles, one perfect companion.<br/>Choose the soft, breathable sport silicone band for active days and effortless comfort, or the premium, elegant leather band for refined, timeless style.<br/>Slim design, long-lasting battery, and all-in-one women’s health monitoring—whether you’re working out or dressing up, FANY Luna complements your every look and every moment.</p>",
+            "font_size": "f-20",
+            "text_width": 800
+          }
+        }
+      },
+      "block_order": [
+        "heading_f9pRMJ",
+        "text_hVqAkD"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 30,
+        "padding_bottom": 52,
+        "block_width": 800
+      }
+    },
+    "breadcrumbs_section_LWT8b6": {
+      "type": "breadcrumbs-section",
+      "name": "面包屑导航",
+      "settings": {
+        "color_scheme": "",
+        "parent_label": "",
+        "parent_link": "",
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_left": 52,
+        "padding_right": 0,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 20,
+        "padding_left_mobile": 16,
+        "padding_right_mobile": 0,
+        "desktop_font_size": 16,
+        "mobile_font_size": 16
+      }
+    },
+    "image_text_dL7gtd": {
+      "type": "image-text",
+      "name": "上下结构图文",
+      "settings": {
+        "header": "<p>Smart Watches for Women</p>",
+        "text": "<p>FANY smartwatches offer a graceful way to understand your body, track your wellness, and stay connected—without compromising your personal style. Designed for women, they combine timeless elegance with thoughtful technology to help you monitor sleep, heart rate, blood oxygen levels, stress, mood, menstrual cycles, steps, and daily activity. With 120+ fitness modes, smart notifications, and up to 10 days of battery life, FANY keeps you connected to your health and your everyday rhythm—beautifully, effortlessly, and on your terms.</p><p>Not Sure Which FANY Luna Is Right for You?<br/><br/>Leather or silicone? Both FANY Luna smartwatches offer the same core technology, but the right band depends on your style and lifestyle. Compare comfort, weight, materials, and everyday use to find the Luna that fits you best.<br/><br/><a href=\"https://fany.us/pages/fany-luna-leather-vs-silicone\" target=\"_blank\" title=\"https://fany.us/pages/fany-luna-leather-vs-silicone\">Compare FANY Luna Leather vs. Silicone</a></p>",
+        "img_first": true,
+        "img_has_back": false,
+        "text_alignment": "left",
+        "back_color": "",
+        "font_color": "#1e0e06",
+        "title_font_size": 28,
+        "text_font_size": 16,
+        "img_text_margin": 75,
+        "padding_top": 0,
+        "padding_bottom": 20,
+        "mobile_header": "<p>Smart Watches for Women</p>",
+        "mobile_text": "<p>FANY smartwatches offer a graceful way to understand your body, track your wellness, and stay connected—without compromising your personal style. Designed for women, they combine timeless elegance with thoughtful technology to help you monitor sleep, heart rate, blood oxygen levels, stress, mood, menstrual cycles, steps, and daily activity. With 120+ fitness modes, smart notifications, and up to 10 days of battery life, FANY keeps you connected to your health and your everyday rhythm—beautifully, effortlessly, and on your terms.</p><p>Not Sure Which FANY Luna Is Right for You?<br/><br/>Leather or silicone? Both FANY Luna smartwatches offer the same core technology, but the right band depends on your style and lifestyle. Compare comfort, weight, materials, and everyday use to find the Luna that fits you best.<br/><br/><a href=\"https://fany.us/pages/fany-luna-leather-vs-silicone\" target=\"_blank\" title=\"https://fany.us/pages/fany-luna-leather-vs-silicone\">Compare FANY Luna Leather vs. Silicone</a></p>",
+        "mobile_img_first": true,
+        "mobile_img_has_back": false,
+        "mobile_text_alignment": "center",
+        "mobile_back_color": "",
+        "mobile_font_color": "#1e0e06",
+        "mobile_title_font_size": 24,
+        "mobile_text_font_size": 16,
+        "mobile_img_text_margin": 0,
+        "mobile_padding_top": 0,
+        "mobile_padding_bottom": 20
+      }
+    },
+    "collection_tabs_gVPgFn": {
+      "type": "collection-tabs",
+      "blocks": {
+        "collection_tab_bjVDtj": {
+          "type": "collection_tab",
+          "settings": {
+            "collection": "all-products",
+            "link": ""
+          }
+        },
+        "collection_tab_XgcXET": {
+          "type": "collection_tab",
+          "settings": {
+            "collection": "accessories",
+            "link": ""
+          }
+        },
+        "collection_tab_M9ykVN": {
+          "type": "collection_tab",
+          "settings": {
+            "collection": "bands",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_tab_bjVDtj",
+        "collection_tab_XgcXET",
+        "collection_tab_M9ykVN"
+      ],
+      "name": "系列集合切换按钮",
+      "settings": {
+        "aria_label": "系列集合导航",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 20
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 12,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": false,
+        "filter_type": "horizontal",
+        "enable_sorting": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "1788356255cfa79169": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_cf0287d_eygYeb": {
+          "type": "ai_gen_block_cf0287d",
+          "settings": {
+            "eyebrow": "Your Health, Your Way",
+            "heading": "Why Choose a Women's Smartwatch?",
+            "description": "A smartwatch can help simplify everyday routines by bringing health, fitness and useful notifications to your wrist. For women, comfort and size can be just as important as features. A smaller, lightweight smartwatch can be easier to wear throughout the day, while wellness tools can help you keep track of sleep, activity, stress and other personal trends.",
+            "cta_label": "",
+            "cta_link": "",
+            "card_1_image": "shopify://shop_images/FANY_Luna_Leather_banner-M.webp",
+            "card_1_category": "Style",
+            "card_1_title": "Lightweight Design",
+            "card_1_text": "A lightweight smartwatch can be more comfortable for all-day wear, especially during work, exercise, and sleep.",
+            "card_2_image": "shopify://shop_images/FANY_Luna_Leather_-_-M_2e828c45-d0b9-44c1-be35-f76627052969.webp",
+            "card_2_category": "Wellness",
+            "card_2_title": "Women's Wellness Tracking",
+            "card_2_text": "Look for features such as sleep, heart rate, stress and menstrual cycle tracking if wellness is an important part of your routine.",
+            "card_3_image": "shopify://shop_images/FANY-Luna-Silicone-PC_M-_4.webp",
+            "card_3_category": "Movement",
+            "card_3_title": "Fitness Tracking",
+            "card_3_text": "Workout modes can help track activities such as walking, running, cycling, yoga, and strength training.",
+            "card_4_image": "shopify://shop_images/FANY-Luna-Mocha_Brown-women-smart-watch-15.webp",
+            "card_4_category": "Mindset",
+            "card_4_title": "Smart Everyday Features",
+            "card_4_text": "Notifications, alarms, timers and other connected features can help reduce the need to check your phone throughout the day.",
+            "image_width": 360,
+            "image_height": 480,
+            "desktop_width_percent": 100,
+            "section_padding": 70,
+            "card_radius": 0,
+            "button_radius": 0,
+            "background_color": "#faf4f4",
+            "text_color": "#1e0e06",
+            "accent_color": "#9e7163",
+            "button_color": "#58443c",
+            "button_text_color": "#ffffff",
+            "heading_font": "lato_n4",
+            "body_font": "lato_n4"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_cf0287d_eygYeb"
+      ],
+      "settings": {}
+    },
+    "rich_text_7mUy6c": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_XVEwVK": {
+          "type": "heading",
+          "settings": {
+            "heading": "Why Choose FANY Luna Smartwatches? &nbsp;",
+            "heading_size": "h2",
+            "heading_width": 600
+          }
+        },
+        "text_fXYj77": {
+          "type": "text",
+          "settings": {
+            "text": "<h3>Compact Design for Everyday Wear</h3><p>FANY Luna features a 37.5mm round case and a slim profile designed for an understated appearance. Its published wrist fit range is 144–202mm, so measuring your wrist before ordering is important.</p><h3>Everyday Wellness and Activity Tracking</h3><p>FANY Luna provides features such as heart rate monitoring, sleep tracking, step counting, and menstrual cycle tracking, helping users review everyday wellness and activity patterns.</p><p>These measurements are intended for general wellness reference, not medical diagnosis.</p><h3>Workout Modes for Different Activities</h3><p>Record supported activities such as walking, running, yoga, and cycling. Choose the activities you actually use rather than judging a smartwatch only by the total number of available modes.</p><h3>Smart Notifications and Everyday Convenience</h3><p>Receive supported smartphone notifications and use everyday tools such as alarms and timers. Availability depends on your phone, app permissions, and device settings.</p><h3>Interchangeable Watch Bands</h3><p>FANY Luna supports compatible 16mm quick-release bands, giving you options for everyday wear, exercise, and dressier occasions.</p><p>Explore our <a href=\"https://fany.us/collections/bands\">FANY smartwatch bands</a> for additional styles.</p>",
+            "font_size": "f-18",
+            "text_width": 800
+          }
+        }
+      },
+      "block_order": [
+        "heading_XVEwVK",
+        "text_fXYj77"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52,
+        "block_width": 800
+      }
+    },
+    "rich_text_hJa8hj": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_E3pdTr": {
+          "type": "heading",
+          "settings": {
+            "heading": "How to Choose the Right Smartwatch for Women",
+            "heading_size": "h2",
+            "heading_width": 600
+          }
+        },
+        "text_UHcncP": {
+          "type": "text",
+          "settings": {
+            "text": "<p>When shopping for a women's smartwatch, start with the features and fit that matter most to your routine.</p><p><strong>Check the wrist size.</strong> A smaller case doesn't always mean a better fit. Compare your wrist circumference with the manufacturer's published band range.</p><p><strong>Consider your daily activities.</strong> If you exercise frequently, a silicone band may be more convenient. If you prefer classic everyday styling, leather could be a better match.</p><p><strong>Review smartphone compatibility.</strong> Confirm that the watch and companion app work with your phone and support the notifications you need.</p><p><strong>Look at the wellness features.</strong> Choose tracking functions you'll actually use, such as daily activity, heart rate, or sleep monitoring.</p><p><strong>Think about personalization.</strong> Interchangeable bands and customizable watch faces can make a smartwatch suitable for different occasions.</p><p>For more help choosing the right size, read our <a href=\"https://fany.us/blogs/wellness-fitness/best-smartwatch-for-small-wrists\">Smartwatch Guide for Small Wrists</a>.</p>",
+            "font_size": "f-18",
+            "text_width": 800
+          }
+        }
+      },
+      "block_order": [
+        "heading_E3pdTr",
+        "text_UHcncP"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52,
+        "block_width": 800
+      }
+    },
+    "collapsible_content_jmKYAg": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_f4cQeF": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "1.  What is the best FANY smartwatch for women?",
+            "icon": "none",
+            "row_content": "<p>FANY Luna Leather is worth considering if you prefer a classic watch style, while FANY Luna Silicone is better suited to casual wear and active routines. Both offer the same core smartwatch platform.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_V4UKmN": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "2. What wrist sizes does the FANY Luna fit?",
+            "icon": "none",
+            "row_content": "<p>FANY Luna measures 37.5 × 37.5 × 10.4 mm and fits wrists with a circumference of 144–202 mm, offering a comfortable fit for most women.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_bqwYY3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "3. Can I easily change the FANY Luna watch bands?",
+            "icon": "none",
+            "row_content": "<p>Yes. FANY Luna features 16 mm quick-release bands that can be easily changed without any tools. Simply release the band and switch to your favorite silicone or leather style.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_yAgNVc": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "4. Is the FANY Luna comfortable for sensitive skin?",
+            "icon": "none",
+            "row_content": "<p>Yes. FANY Luna bands are made from carefully selected, skin-friendly materials that meet our high standards for safety and comfort. From genuine cowhide leather to soft silicone, each band is designed to feel smooth, breathable, and comfortable for everyday wear.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_Ayz8B9": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "5. Is the FANY Luna smartwatch waterproof?",
+            "icon": "none",
+            "row_content": "<p>Yes. FANY Luna features IP68 water resistance and is suitable for everyday wear. Avoid hot water, saunas, hot tubs, and high-pressure water to help protect the watch.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        },
+        "collapsible_row_e3ink9": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "6. Is a leather or silicone smartwatch better for everyday wear?",
+            "icon": "none",
+            "row_content": "<p>Leather provides a traditional appearance for work and casual outfits. Silicone is generally easier to clean after exercise. Choose according to your daily activities and preferences.</p>",
+            "page": "",
+            "faq_open_by_default": false
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_f4cQeF",
+        "collapsible_row_V4UKmN",
+        "collapsible_row_bqwYY3",
+        "collapsible_row_yAgNVc",
+        "collapsible_row_Ayz8B9",
+        "collapsible_row_e3ink9"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "enable_black_friday_style": false,
+        "faq_navigation_anchor": "faq",
+        "faq_background": "#221008",
+        "faq_heading_color": "#ffffff",
+        "faq_question_color": "#ffffff",
+        "faq_answer_color": "#d4d4d4",
+        "faq_mobile_answer_color": "#ffffff",
+        "faq_heading_glow": true,
+        "faq_glow_color": "#ffb800",
+        "faq_glow_inner_color": "#fcc12b",
+        "faq_heading_size": 28,
+        "faq_mobile_heading_size": 24,
+        "faq_question_line_height": 120,
+        "faq_answer_line_height": 150,
+        "faq_desktop_heading_gap": 24,
+        "faq_mobile_heading_gap": 20,
+        "faq_desktop_item_gap": 40,
+        "faq_mobile_item_gap": 20,
+        "faq_desktop_answer_gap": 12,
+        "faq_mobile_answer_gap": 0,
+        "desktop_padding_top": 80,
+        "desktop_padding_bottom": 80,
+        "mobile_padding_top": 24,
+        "mobile_padding_bottom": 48,
+        "caption": "",
+        "heading": "FAQ",
+        "heading_size": "h2",
+        "heading_color": "#121212",
+        "heading_alignment": "center",
+        "heading_position": "inside",
+        "mobile_heading_size": 28,
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "hide_question_dividers": false,
+        "questions_padding_top": 0,
+        "questions_padding_bottom": 0,
+        "question_title_font_size": 18,
+        "question_title_font_weight": "700",
+        "answer_font_size": 16,
+        "answer_font_weight": "400",
+        "mobile_question_title_font_size": 16,
+        "mobile_question_title_font_weight": "700",
+        "mobile_answer_font_size": 14,
+        "mobile_answer_font_weight": "400",
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "image_banner_zPR6f6",
+    "rich_text_p3rThm",
+    "breadcrumbs_section_LWT8b6",
+    "image_text_dL7gtd",
+    "collection_tabs_gVPgFn",
+    "product-grid",
+    "1788356255cfa79169",
+    "rich_text_7mUy6c",
+    "rich_text_hJa8hj",
+    "collapsible_content_jmKYAg"
+  ]
+}
