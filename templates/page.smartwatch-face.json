@@ -166,11 +166,11 @@
         "card_mRKnM4": {
           "type": "card",
           "settings": {
-            "desktop_image": "shopify://shop_images/Thanksgiving6.webp",
+            "desktop_image": "shopify://shop_images/Christmas-face1.webp",
             "mobile_image": "shopify://shop_images/Thanksgiving6.webp",
             "image_alt": "",
-            "heading": "Harvest Toast",
-            "description": "A toast to gratitude and togetherness. Capturing the magic of Thanksgiving, celebrating friendship, love, and bountiful moments on your wrist.",
+            "heading": "Ruby Poinsettia",
+            "description": "Radiating Christmas snowflakes bloom with radiance across a rich ruby dial, bringing warmth, joy, and sparkling holiday wishes to every glance at your wrist.",
             "link": ""
           }
         },
@@ -228,8 +228,8 @@
       ],
       "name": "节日产品轮播",
       "settings": {
-        "heading": "New in: Thanksgiving Watch Face",
-        "description": "<p>Celebrate Thanksgiving with five festive new watch faces! Inspired by turkey, pumpkin pie, cozy fall drinks, and moments of gratitude, each design brings the warmth and joy of Thanksgiving right to your wrist.</p>",
+        "heading": "New in: Christmas Watch Faces",
+        "description": "<p>Celebrate the magic of Christmas with five festive new watch faces! Inspired by twinkling Christmas lights, holiday gifts, snowy scenes, and cozy winter moments, each design brings the warmth, wonder, and joy of the holiday season right to your wrist.</p>",
         "carousel_label": "节日产品",
         "navigation_anchor": "New in",
         "background_color": "#ffffff",
