@@ -166,55 +166,66 @@
         "card_mRKnM4": {
           "type": "card",
           "settings": {
-            "desktop_image": "shopify://shop_images/Thanksgiving6.webp",
-            "mobile_image": "shopify://shop_images/Thanksgiving6.webp",
+            "desktop_image": "shopify://shop_images/Christmas-face1.webp",
+            "mobile_image": "shopify://shop_images/Christmas-face1.webp",
             "image_alt": "",
-            "heading": "Harvest Toast",
-            "description": "A toast to gratitude and togetherness. Capturing the magic of Thanksgiving, celebrating friendship, love, and bountiful moments on your wrist.",
+            "heading": "Ruby Poinsettia",
+            "description": "Radiating Christmas snowflakes bloom with radiance across a rich ruby dial, bringing warmth, joy, and sparkling holiday wishes to every glance at your wrist.",
             "link": ""
           }
         },
         "card_UNhKrX": {
           "type": "card",
           "settings": {
-            "desktop_image": "shopify://shop_images/Thanksgiving9.webp",
-            "mobile_image": "shopify://shop_images/Thanksgiving9.webp",
+            "desktop_image": "shopify://shop_images/Christmas-face2.webp",
+            "mobile_image": "shopify://shop_images/Christmas-face2.webp",
             "image_alt": "",
-            "heading": "Funky Turkey",
-            "description": "A playful DJ turkey blending Thanksgiving cheer with retro beats, bringing festive energy and effortless fun right to your wrist.",
-            "link": ""
-          }
-        },
-        "card_gUtFbG": {
-          "type": "card",
-          "settings": {
-            "desktop_image": "shopify://shop_images/Thanksgiving7.webp",
-            "mobile_image": "shopify://shop_images/Thanksgiving7.webp",
-            "image_alt": "",
-            "heading": "Cinnamon Latte",
-            "description": "A cozy sip of fall. Steaming warmth and aromatic spice wrapped in a comforting cup, bringing instant calm to your wrist.",
+            "heading": "Gilded Noel",
+            "description": "Starry crimson meets gilded clouds, mother of pearl waves, and holly berries, carrying warm wishes of Christmas joy and luxury.",
             "link": ""
           }
         },
         "card_tg9Hna": {
           "type": "card",
           "settings": {
-            "desktop_image": "shopify://shop_images/Thanksgiving8.webp",
-            "mobile_image": "shopify://shop_images/Thanksgiving8.webp",
+            "desktop_image": "shopify://shop_images/Christmas-face3.webp",
+            "mobile_image": "shopify://shop_images/Christmas-face3.webp",
             "image_alt": "",
-            "heading": "Cozy Pie",
-            "description": "A warm slice of Thanksgiving comfort. Eight delicious pies bringing sweet, festive joy and a cozy vibe to your wrist.",
+            "heading": "Starlit Deer",
+            "description": "A gold outlined deer and twinkling stars shine on brushed emerald with festive holly berries, bringing grace, wonder, and warm Christmas wishes.",
+            "link": ""
+          }
+        },
+        "card_gUtFbG": {
+          "type": "card",
+          "settings": {
+            "desktop_image": "shopify://shop_images/Christmas-face4.webp",
+            "mobile_image": "shopify://shop_images/Christmas-face4.webp",
+            "image_alt": "",
+            "heading": "Rock Santa",
+            "description": "A retro pop art Santa in red sunglasses raises a festive drink with bold digital time, bringing fun, laughter, and groovy Christmas cheer.",
             "link": ""
           }
         },
         "card_bChxfK": {
           "type": "card",
           "settings": {
-            "desktop_image": "shopify://shop_images/Thanksgiving10.webp",
-            "mobile_image": "shopify://shop_images/Thanksgiving10.webp",
+            "desktop_image": "shopify://shop_images/Christmas-face5.webp",
+            "mobile_image": "shopify://shop_images/Christmas-face5.webp",
             "image_alt": "",
-            "heading": "Holiday Muse",
-            "description": "A chic fusion of Parisian elegance, autumn warmth and timeless quiet luxury. Channeling your inner holiday muse for your wrist.",
+            "heading": "Snowy Pine",
+            "description": "Soft snowflakes fall across a golden pine and festive holly berries, bringing peace, magic, and warm Christmas wishes to your wrist.",
+            "link": ""
+          }
+        },
+        "card_CiyGtR": {
+          "type": "card",
+          "settings": {
+            "desktop_image": "shopify://shop_images/Christmas-face6.webp",
+            "mobile_image": "shopify://shop_images/Christmas-face6.webp",
+            "image_alt": "",
+            "heading": "Christmas Crown",
+            "description": "Twelve square diamonds crown an emerald bezel over radiating ruby snowflakes, bringing regal grace, sparkle, and warm Christmas wishes to your wrist.",
             "link": ""
           }
         }
@@ -222,14 +233,15 @@
       "block_order": [
         "card_mRKnM4",
         "card_UNhKrX",
-        "card_gUtFbG",
         "card_tg9Hna",
-        "card_bChxfK"
+        "card_gUtFbG",
+        "card_bChxfK",
+        "card_CiyGtR"
       ],
       "name": "节日产品轮播",
       "settings": {
-        "heading": "New in: Thanksgiving Watch Face",
-        "description": "<p>Celebrate Thanksgiving with five festive new watch faces! Inspired by turkey, pumpkin pie, cozy fall drinks, and moments of gratitude, each design brings the warmth and joy of Thanksgiving right to your wrist.</p>",
+        "heading": "New in: Christmas Watch Faces",
+        "description": "<p>Celebrate the magic of Christmas with five festive new watch faces! Inspired by twinkling Christmas lights, holiday gifts, snowy scenes, and cozy winter moments, each design brings the warmth, wonder, and joy of the holiday season right to your wrist.</p>",
         "carousel_label": "节日产品",
         "navigation_anchor": "New in",
         "background_color": "#ffffff",
